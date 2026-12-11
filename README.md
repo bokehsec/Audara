@@ -7,13 +7,14 @@ The source is available under the PolyForm Noncommercial licence (see [Licence](
 ## Screenshots
 
 <p>
-  <img src="docs/screenshots/home.png" alt="Home screen with Continue Listening and On Deck" width="200">
-  <img src="docs/screenshots/player.png" alt="Audiobook player with chapter progress, speed, sleep timer, chapters and bookmarks" width="200">
-  <img src="docs/screenshots/audiobooks.png" alt="Audiobook library with progress filters" width="200">
-  <img src="docs/screenshots/podcast.png" alt="Podcast show page with its episode list" width="200">
+  <img src="docs/screenshots/home.png" alt="Home screen with Continue Listening and On Deck" width="170">
+  <img src="docs/screenshots/podcast.png" alt="Podcast show page with its episode list" width="170">
+  <img src="docs/screenshots/podcast-player.png" alt="Podcast episode player" width="170">
+  <img src="docs/screenshots/audiobooks.png" alt="Audiobook library with progress filters" width="170">
+  <img src="docs/screenshots/player.png" alt="Audiobook player with chapter progress, speed, sleep timer, chapters and bookmarks" width="170">
 </p>
 
-The books and shows pictured are sample content made for these screenshots.
+Podcast names and artwork belong to their publishers and are shown only to illustrate the app. The audiobooks are sample files with placeholder covers.
 
 ## Features
 
