@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="1" systemVersion="11A491" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="Audiobook" representedClassName="Audiobook" syncable="YES" codeGenerationType="class">
+        <attribute name="author" optional="YES" attributeType="String"/>
+        <attribute name="currentTime" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="dateAdded" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="desc" optional="YES" attributeType="String"/>
+        <attribute name="metadataLookupAttempted" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="duration" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="fileURL" attributeType="URI"/>
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="isCompleted" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="lastPlayedDate" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="title" attributeType="String"/>
+        <attribute name="artwork" optional="YES" attributeType="Binary"/>
+        <attribute name="securityBookmark" optional="YES" attributeType="Binary"/>
+        <attribute name="localMirrorRelativePath" optional="YES" attributeType="String"/>
+        <relationship name="bookmarks" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="Bookmark" inverseName="audiobook" inverseEntity="Bookmark"/>
+        <relationship name="chapters" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="Chapter" inverseName="audiobook" inverseEntity="Chapter"/>
+        <relationship name="segments" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="AudiobookSegment" inverseName="audiobook" inverseEntity="AudiobookSegment"/>
+        <relationship name="watchSyncState" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="WatchSyncState" inverseName="audiobook" inverseEntity="WatchSyncState"/>
+    </entity>
+    <entity name="AudiobookSegment" representedClassName="AudiobookSegment" syncable="YES" codeGenerationType="class">
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="segmentIndex" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="title" optional="YES" attributeType="String"/>
+        <attribute name="fileURL" attributeType="URI"/>
+        <attribute name="fileRelativePath" optional="YES" attributeType="String"/>
+        <attribute name="startTime" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="duration" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="fileSize" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="isChapterBased" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="chapterTitle" optional="YES" attributeType="String"/>
+        <relationship name="audiobook" maxCount="1" deletionRule="Nullify" destinationEntity="Audiobook" inverseName="segments" inverseEntity="Audiobook"/>
+        <relationship name="watchSyncState" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="SegmentSyncState" inverseName="segment" inverseEntity="SegmentSyncState"/>
+    </entity>
+    <entity name="Bookmark" representedClassName="Bookmark" syncable="YES" codeGenerationType="class">
+        <attribute name="createdDate" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="note" optional="YES" attributeType="String"/>
+        <attribute name="position" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="title" attributeType="String"/>
+        <relationship name="audiobook" maxCount="1" deletionRule="Nullify" destinationEntity="Audiobook" inverseName="bookmarks" inverseEntity="Audiobook"/>
+    </entity>
+    <entity name="Chapter" representedClassName="Chapter" syncable="YES" codeGenerationType="class">
+        <attribute name="duration" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="startTime" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="title" attributeType="String"/>
+        <relationship name="audiobook" maxCount="1" deletionRule="Nullify" destinationEntity="Audiobook" inverseName="chapters" inverseEntity="Audiobook"/>
+    </entity>
+    <entity name="WatchSyncState" representedClassName="WatchSyncState" syncable="YES" codeGenerationType="class">
+        <attribute name="shouldSync" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="onWatch" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="state" attributeType="String" defaultValueString="idle"/>
+        <attribute name="progress" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="lastError" optional="YES" attributeType="String"/>
+        <attribute name="lastErrorCode" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="lastTransferId" optional="YES" attributeType="String"/>
+        <attribute name="updatedAt" attributeType="Date"/>
+        <relationship name="audiobook" optional="NO" maxCount="1" deletionRule="Nullify" destinationEntity="Audiobook" inverseName="watchSyncState" inverseEntity="Audiobook"/>
+    </entity>
+    <entity name="SegmentSyncState" representedClassName="SegmentSyncState" syncable="YES" codeGenerationType="class">
+        <attribute name="shouldSync" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="onWatch" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="state" attributeType="String" defaultValueString="idle"/>
+        <attribute name="progress" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="lastError" optional="YES" attributeType="String"/>
+        <attribute name="lastErrorCode" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="priority" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="updatedAt" attributeType="Date"/>
+        <relationship name="segment" optional="NO" maxCount="1" deletionRule="Nullify" destinationEntity="AudiobookSegment" inverseName="watchSyncState" inverseEntity="AudiobookSegment"/>
+    </entity>
+    <elements>
+        <element name="Audiobook" positionX="-63" positionY="-18" width="128" height="224"/>
+        <element name="AudiobookSegment" positionX="340" positionY="-18" width="128" height="194"/>
+        <element name="Bookmark" positionX="-54" positionY="253" width="128" height="119"/>
+        <element name="Chapter" positionX="135" positionY="253" width="128" height="104"/>
+        <element name="SegmentSyncState" positionX="340" positionY="200" width="128" height="164"/>
+        <element name="WatchSyncState" positionX="135" positionY="-18" width="128" height="149"/>
+    </elements>
+</model>

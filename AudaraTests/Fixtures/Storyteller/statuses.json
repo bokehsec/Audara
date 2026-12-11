@@ -1,0 +1,50 @@
+[
+  {
+    "uuid": "378f4158-9932-4cbb-97ef-9253a7452a5f",
+    "name": "To read",
+    "isDefault": false,
+    "createdAt": "2026-08-18 19:30:55",
+    "updatedAt": "2026-08-25 10:52:06",
+    "label": "To read"
+  },
+  {
+    "uuid": "97558775-c9fe-4cc8-ba24-fc2b4325cd7a",
+    "name": "Reading",
+    "isDefault": false,
+    "createdAt": "2026-08-18 19:30:55",
+    "updatedAt": "2026-08-20 11:03:47",
+    "label": "Reading"
+  },
+  {
+    "uuid": "4a2a467a-4903-42b1-add5-ce0c7d3ca1ce",
+    "name": "Read",
+    "isDefault": false,
+    "createdAt": "2026-08-18 19:30:55",
+    "updatedAt": "2026-08-20 11:03:47",
+    "label": "Read"
+  },
+  {
+    "uuid": "959fbbc9-240a-4259-ab27-fe0f27a291a4",
+    "name": "No Status",
+    "isDefault": false,
+    "createdAt": "2026-08-25 09:57:28",
+    "updatedAt": "2026-08-25 09:57:28",
+    "label": "No Status"
+  },
+  {
+    "uuid": "ff431334-823e-42d0-85e2-05193f58f91f",
+    "name": "Downloads",
+    "isDefault": true,
+    "createdAt": "2026-08-26 12:16:01",
+    "updatedAt": "2026-08-26 12:20:02",
+    "label": "Downloads"
+  },
+  {
+    "uuid": "3d4a0d7d-2b5f-4650-b5ea-b812283fd879",
+    "name": "delete",
+    "isDefault": false,
+    "createdAt": "2026-08-26 12:19:37",
+    "updatedAt": "2026-08-26 12:19:56",
+    "label": "Delete"
+  }
+]

@@ -1,0 +1,1846 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0023D458010C4BB3BAAE3BE8 /* Audara/Views/WatchSyncSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631EBE87195E4C8FB5020528 /* Audara/Views/WatchSyncSettingsView.swift */; };
+		00AA77EF98E58D0BF4D538A2 /* Audara/Views/WideSplitLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A4844C3A7CDAE400AA77EF /* Audara/Views/WideSplitLayout.swift */; };
+		1062384C17D84280927C106D /* Audara/Views/MartianTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D168C44B06C74F529A44143F /* Audara/Views/MartianTheme.swift */; };
+		147B9C6D60E21B8AE10A980E /* Audara/Views/PodcastDiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 699C04B68CF85FDCBDD5FDC5 /* Audara/Views/PodcastDiscoveryView.swift */; };
+		1654F1B7BC5AD319D78C892F /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7F05D18A7C32637F8D5FE1E9 /* WidgetKit.framework */; };
+		20984BB8AAA6E4BC7131C154 /* Audara/Views/EpisodeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA60EF58A2CB13F54DEF491F /* Audara/Views/EpisodeListView.swift */; };
+		244DC9F40BCB17A74BA22F18 /* PlaceholderArtworkGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BE67BA8B38E400AB86E5BA8 /* PlaceholderArtworkGenerator.swift */; };
+		27D0C18B5BE5761D097BD932 /* EpisodeRowActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F33828DF73101C876BF06B3 /* EpisodeRowActions.swift */; };
+		283ABD2FBF3C58559C21D29E /* Audara/Services/DeferredStartupCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4296A19EEAD6464FE6AFC0B /* Audara/Services/DeferredStartupCoordinator.swift */; };
+		31B3C0B872C47C7B12E14954 /* Audara/Views/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CA902FD2F8F3CDD16C2672E /* Audara/Views/MainTabView.swift */; };
+		33C20FC98AFD4BAC4A3EE766 /* Audara/Views/HomeFeedRows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56AA4C7B85B46F7EB1535D20 /* Audara/Views/HomeFeedRows.swift */; };
+		38B2576FFEAE63365F371418 /* AudaraComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC399C50A8E624A2076602A3 /* AudaraComplication.swift */; };
+		3946E5A9D461616BC4F9ABA9 /* Audara/Services/NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEBC157F4430BEE57F251730 /* Audara/Services/NetworkMonitor.swift */; };
+		402CF3A41E98592CF6857BEA /* Audara/Utilities/PerformanceLogging.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A6B36EA3FA0FFB5836AC92 /* Audara/Utilities/PerformanceLogging.swift */; };
+		433FBD79F0BAC76E3F35E19E /* Audara/Models/PreviewPlayableEpisode.swift in Sources */ = {isa = PBXBuildFile; fileRef = E156E74EC2A60E529C0C68A5 /* Audara/Models/PreviewPlayableEpisode.swift */; };
+		49F5A4C0D59A16B772220C5F /* Audara/Views/PodcastPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40EAE57AB9076062AEAA9A70 /* Audara/Views/PodcastPreviewView.swift */; };
+		4A105F69A0D7405E9F6A5201 /* Audara/Views/PlaylistLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A105F68A0D7405E9F6A5201 /* Audara/Views/PlaylistLibraryView.swift */; };
+		4A3586ADBB5F40E2B2134B87 /* Audara/Views/AudioProgressSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69171053CA445C682C03210 /* Audara/Views/AudioProgressSlider.swift */; };
+		4C680BE7A3A8D2AEF02B01DE /* DataExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 246B8C9517064B6DF49CFB1F /* DataExportService.swift */; };
+		4DE2EE993FA1258C506DE8D3 /* AddFeedSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F54A87B6CC586A753660F323 /* AddFeedSheet.swift */; };
+		4EE734035C4A4DE5949BCB4A /* Audara/Views/CategoryPodcastListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CD65D2C9984BB09E65736C /* Audara/Views/CategoryPodcastListView.swift */; };
+		4FB323540BE2D79210E4BEEF /* Audara/Views/SyncErrorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF721DB3D245FDF8BE057A6 /* Audara/Views/SyncErrorSheet.swift */; };
+		52370B3322295E937880F872 /* Audara/Utilities/ChecksumCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE248F72E45E56F8735C2D0 /* Audara/Utilities/ChecksumCache.swift */; };
+		52A039897DF7A6042120636A /* Audara/Utilities/ArtworkCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704B13EB64BDB03DBFAEB978 /* Audara/Utilities/ArtworkCache.swift */; };
+		5DBDFFE74D812C17DBA72C87 /* Audara/AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79DA6852D70A4C475510684C /* Audara/AppDelegate.swift */; };
+		6158F730E4CD798C1A5FC4B9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 160D98C7B4F690EB099AEB43 /* SwiftUI.framework */; };
+		64A7F02D1D73448D65320A31 /* Audara/Views/PodcastSubscriptionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8377474EE09AEED974297539 /* Audara/Views/PodcastSubscriptionsView.swift */; };
+		66C0907909613E5D42DFE806 /* Audara/Services/PodcastDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4240B1661625784246E8387 /* Audara/Services/PodcastDiscoveryService.swift */; };
+		72EAA41BFDDB099A04A201FD /* Audara/Views/PodcastDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5783805EE0E8462FBDF0EAC7 /* Audara/Views/PodcastDetailView.swift */; };
+		78DC8455E649728A8DE6CBA4 /* Audara/Views/HomeContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205D7CD6541155173603A6B6 /* Audara/Views/HomeContentView.swift */; };
+		7A1B2C3D4E5F60718293A4B5 /* RuleChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C7D8E9F0A1B2C3D4E5F6071 /* RuleChip.swift */; };
+		7C104C2AF155E90833C25D3A /* Audara/Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1696CF4B084894297034A718 /* Audara/Views/SettingsView.swift */; };
+		8133282D33D1487204DB9727 /* AudaraComplication.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = BA2766EC75BDC3A54D3277F1 /* AudaraComplication.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8354086631EDBB57AB7F3DA2 /* PodcastViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66F745133A39176E8E8C7DB8 /* PodcastViewModel.swift */; };
+		84B649F7F6D0F2BD8CEEE2E7 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE51D2B46893277ABB385922 /* StorageService.swift */; };
+		85DC601EB2655122D0A271CA /* Audara/ViewModels/PodcastDiscoveryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DD9C55718B457BB368665D /* Audara/ViewModels/PodcastDiscoveryViewModel.swift */; };
+		86AA6022458EAD6ECA5D2084 /* Playable.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41AFD4D73EE8749F9A7E781 /* Playable.swift */; };
+		873469846C1745F1BFF2D898 /* Audara/ViewModels/AdaptiveNavigationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15BA325A50FFF14487346984 /* Audara/ViewModels/AdaptiveNavigationModel.swift */; };
+		87B61066E146FAD11C4FA37E /* ExportTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E1CE0FA9C9CD8E3198277B /* ExportTypes.swift */; };
+		89D14C1E1F411E6B47FB3DEC /* Audara/Views/WideLibraryPanes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80ED468C2E97591889D14C1E /* Audara/Views/WideLibraryPanes.swift */; };
+		8FD1852F50FF4A85A6FAF8D4 /* Audara/Views/AudiobookSegmentSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 852C4AFC1D73410692E53B90 /* Audara/Views/AudiobookSegmentSyncView.swift */; };
+		944E55BDA9249F2C36A6790C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A0DC7650863569908F467F4 /* Foundation.framework */; };
+		952CB17E2E1BCFF4D39CBC5B /* Audara/Utilities/HTMLToAttributedString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 667CAE7BAFCB711FA5076C25 /* Audara/Utilities/HTMLToAttributedString.swift */; };
+		959E899215D209169BE63E8E /* Audara/Services/PodcastDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F29A17B6551858B5095BB48 /* Audara/Services/PodcastDownloadManager.swift */; };
+		9E8911FFBD938D98B31E6316 /* Audara/ViewModels/PodcastDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA72EAF4A692553BABB5541C /* Audara/ViewModels/PodcastDetailViewModel.swift */; };
+		9FBB5B43913294E72336319D /* Audara/Models/PlaybackCompletionPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C292A62A666848CE43E0000 /* Audara/Models/PlaybackCompletionPolicy.swift */; };
+		A1B2C3D4E5F60718293A4B5D /* Audara/Views/ScrollTitleSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* Audara/Views/ScrollTitleSupport.swift */; };
+		A653BF309322BBB9AA8FB7B2 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C206F2D493F5F3CDD4416BF2 /* AboutView.swift */; };
+		A679FAD166202984D3711763 /* SyncErrorHandling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323E16B130C546FEF3107900 /* SyncErrorHandling.swift */; };
+		A7B0C1D2E3F40123456789AC /* Audara/Services/AudiobookSegmentationRepairService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B0C1D2E3F40123456789AB /* Audara/Services/AudiobookSegmentationRepairService.swift */; };
+		A7B0C1D2E3F4012345678AD2 /* Audara/Services/NeroChapterParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B0C1D2E3F4012345678AD1 /* Audara/Services/NeroChapterParser.swift */; };
+		A95913312D56AF9F78BF7E45 /* PodcastService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC233910EAC6714691EC8059 /* PodcastService.swift */; };
+		A9F04E3B1C2D4E5F60718295 /* Audara/Utilities/PodcastEpisodeOrdering.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F04E3B1C2D4E5F60718294 /* Audara/Utilities/PodcastEpisodeOrdering.swift */; };
+		AA01AA01AA01AA01AA01AA01 /* ImportOrderReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB02BB02BB02BB02BB02BB02 /* ImportOrderReviewSheet.swift */; };
+		AA1001 /* Audara/AudaraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1002 /* Audara/AudaraApp.swift */; };
+		AA1005 /* Audara/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA1006 /* Audara/Assets.xcassets */; };
+		AA1007 /* Audara/Preview Content/Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA1008 /* Audara/Preview Content/Preview Assets.xcassets */; };
+		AA2010 /* Audara/Services/PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2001 /* Audara/Services/PersistenceController.swift */; };
+		AA2011 /* Audara/Services/AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2002 /* Audara/Services/AudioManager.swift */; };
+		AA2012 /* Audara/Services/CloudKitSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2003 /* Audara/Services/CloudKitSyncManager.swift */; };
+		AA2013 /* Audara/ViewModels/LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2004 /* Audara/ViewModels/LibraryViewModel.swift */; };
+		AA2014 /* Audara/ViewModels/PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2005 /* Audara/ViewModels/PlayerViewModel.swift */; };
+		AA2015 /* Audara/Models/DataModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = AA2006 /* Audara/Models/DataModel.xcdatamodeld */; };
+		AA2016 /* Audara/Services/SiriShortcutsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2007 /* Audara/Services/SiriShortcutsManager.swift */; };
+		AA2017 /* Audara/Services/MediaPlayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2008 /* Audara/Services/MediaPlayerManager.swift */; };
+		AA2018 /* Audara/Services/WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2009 /* Audara/Services/WatchConnectivityManager.swift */; };
+		AA2018A /* Audara/Services/AudioSessionHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2009A /* Audara/Services/AudioSessionHelper.swift */; };
+		AA2019 /* Audara/Services/PerformanceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2020 /* Audara/Services/PerformanceManager.swift */; };
+		AA2022 /* Audara/Services/WatchSyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2021 /* Audara/Services/WatchSyncCoordinator.swift */; };
+		AA2023 /* Audara/Services/WatchSyncCoordinator+EpisodeSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2024 /* Audara/Services/WatchSyncCoordinator+EpisodeSync.swift */; };
+		AA2025 /* Audara/Services/WatchSyncCoordinator+WatchCommunication.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2026 /* Audara/Services/WatchSyncCoordinator+WatchCommunication.swift */; };
+		AA2027 /* Audara/Services/WatchSyncCoordinator+Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2028 /* Audara/Services/WatchSyncCoordinator+Diagnostics.swift */; };
+		AA3002 /* Audara/Models/Audiobook.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3001 /* Audara/Models/Audiobook.swift */; };
+		AA3003 /* Audara/Models/WatchSyncState+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3004 /* Audara/Models/WatchSyncState+Extension.swift */; };
+		AA3010 /* Audara/Views/SyncProgressLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3009 /* Audara/Views/SyncProgressLine.swift */; };
+		AA3012 /* Audara/Views/SyncDiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3011 /* Audara/Views/SyncDiagnosticsView.swift */; };
+		AA3050 /* Audara/Models/EpisodeWatchSyncState+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3051 /* Audara/Models/EpisodeWatchSyncState+Extension.swift */; };
+		AA3060 /* Audara/Views/EpisodeWatchSyncChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3061 /* Audara/Views/EpisodeWatchSyncChip.swift */; };
+		AA30877432D1026706D7E805 /* Audara/Views/EpisodePreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADA846A32C3BB81E3C29B62 /* Audara/Views/EpisodePreviewView.swift */; };
+		AA3091 /* Audara/Services/WatchDiagnosticLogPoller.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3090 /* Audara/Services/WatchDiagnosticLogPoller.swift */; };
+		AAF002 /* Audara/Models/Playlist+WatchSyncProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF001 /* Audara/Models/Playlist+WatchSyncProgress.swift */; };
+		AC240001 /* Audara/Models/PlaybackSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC240002 /* Audara/Models/PlaybackSection.swift */; };
+		ACA1001A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA1000A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift */; };
+		ACA1002A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA1000A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift */; };
+		ACA1003A1B2C3D4E5F607180 /* Audara/Models/AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AP1002 /* Audara/Models/AppPreferences.swift */; };
+		AD1002AD1002AD1002AD1002 /* Audara/Services/Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1001AD1001AD1001AD1001 /* Audara/Services/Log.swift */; };
+		ADB1001A /* Audara/Views/AudiobookDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADB1001B /* Audara/Views/AudiobookDetailView.swift */; };
+		ADB1002A /* Audara/Views/ChapterListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADB1002B /* Audara/Views/ChapterListView.swift */; };
+		AFA9C199E30FDBFAF5E58020 /* Audara/Utilities/FeatureFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F4E82C97FACF24541A5784E /* Audara/Utilities/FeatureFlags.swift */; };
+		AI1001 /* Audara/Services/AudiobookImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AI1002 /* Audara/Services/AudiobookImportService.swift */; };
+		AP1001 /* Audara/Models/AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AP1002 /* Audara/Models/AppPreferences.swift */; };
+		B0A1C2D3E4F5678901234001 /* Audara/Views/BookmarkListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A1C2D3E4F5678901234002 /* Audara/Views/BookmarkListView.swift */; };
+		B6BA2BB420A9F808A618BF67 /* Audara/ViewModels/HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA129BB3C8E8DDFCF1F3EE76 /* Audara/ViewModels/HomeViewModel.swift */; };
+		B7E1D0A1C2F34A5B8C6D7E01 /* Audara/Services/EpisodeDownloadProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E1D0A1C2F34A5B8C6D7E00 /* Audara/Services/EpisodeDownloadProgressStore.swift */; };
+		BB1001 /* Audara/Views/DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1002 /* Audara/Views/DocumentPicker.swift */; };
+		BB1005 /* Audara/Views/LogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1006 /* Audara/Views/LogoView.swift */; };
+		BB1007 /* Audara/Views/AudiobookRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1008 /* Audara/Views/AudiobookRow.swift */; };
+		BB1009 /* Audara/Views/ImportProgressOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1010 /* Audara/Views/ImportProgressOverlay.swift */; };
+		C1E96E01E8EE0DD07341CD02 /* Audara/Utilities/ChecksumHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E96E01E8EE0DD07341CD01 /* Audara/Utilities/ChecksumHelper.swift */; };
+		C2AABF7DFEF1DFEC39030F01 /* DataImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0E6C60402C8A6E44EDC913 /* DataImportService.swift */; };
+		COMP0001A1B2C3D4E5F60001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = COMP0001A1B2C3D4E5F60002 /* Assets.xcassets */; };
+		D4A4B56C2E61E5350042CCF8 /* Audara/Views/FullScreenPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A4B56A2E61E5350042CCF8 /* Audara/Views/FullScreenPlayerView.swift */; };
+		D4A4B56D2E61E5350042CCF8 /* Audara/Views/MiniPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A4B56B2E61E5350042CCF8 /* Audara/Views/MiniPlayerView.swift */; };
+		D4A4B56F2E61E5540042CCF8 /* Audara/ViewModels/PlayerPresentationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A4B56E2E61E5540042CCF8 /* Audara/ViewModels/PlayerPresentationViewModel.swift */; };
+		D4B405082E5FDA1C00457B86 /* AudaraWatchApp Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = D4B404E82E5FDA1A00457B86 /* AudaraWatchApp Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D4FFC3C72F034D3500628A99 /* FeedKit in Frameworks */ = {isa = PBXBuildFile; productRef = D4FFC3C62F034D3500628A99 /* FeedKit */; };
+		D4FFC3C92F034D3500628A99 /* XMLKit in Frameworks */ = {isa = PBXBuildFile; productRef = D4FFC3C82F034D3500628A99 /* XMLKit */; };
+		D4FFC3CF2F03F94C00628A99 /* PodcastEmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FFC3CE2F03F94C00628A99 /* PodcastEmptyStateView.swift */; };
+		D82B135C8A3F1A155C1A393E /* CachedAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0194011C2E8EE0DD077341CC /* CachedAsyncImage.swift */; };
+		DBC634BDF3DE6D777117966E /* Audara/Views/AudiobooksLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBB78B6DC8148C56E79057E9 /* Audara/Views/AudiobooksLibraryView.swift */; };
+		E321DDB29713A37C0DC66D26 /* DataManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA24CD9AB9EF78D61A5CB8DD /* DataManagementView.swift */; };
+		E91A0A7E0000000000000001 /* EpisodeArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = E91A0A7E0000000000000002 /* EpisodeArtwork.swift */; };
+		FEED1001 /* Audara/Services/PodcastFeedFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEED1002 /* Audara/Services/PodcastFeedFetcher.swift */; };
+		ICBK1001 /* Audara/Services/ICloudBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ICBK1002 /* Audara/Services/ICloudBackupService.swift */; };
+		IN1001 /* Intents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = IN1002 /* Intents.framework */; };
+		MK0002 /* Audara/Services/RemoteMetricKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = MK0001 /* Audara/Services/RemoteMetricKit.swift */; };
+		OL1001 /* Audara/Services/OpenLibraryMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OL1002 /* Audara/Services/OpenLibraryMetadataService.swift */; };
+		OPML1001 /* Audara/Services/OPMLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = OPML1002 /* Audara/Services/OPMLParser.swift */; };
+		OPML2001 /* Audara/Services/OPMLWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = OPML2002 /* Audara/Services/OPMLWriter.swift */; };
+		PPAC01B /* Audara/Services/PinePodsAccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAC01R /* Audara/Services/PinePodsAccountStore.swift */; };
+		PPAD01B /* Audara/Services/AdSkipController.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAD01R /* Audara/Services/AdSkipController.swift */; };
+		PPAD02B /* Audara/Services/PinePodsAdSkipCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAD02R /* Audara/Services/PinePodsAdSkipCoordinator.swift */; };
+		PPAD03B /* Audara/Views/AdSkippedBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAD03R /* Audara/Views/AdSkippedBanner.swift */; };
+		PPAD05B /* Audara/Services/PinePodsAdSkipPlaylists.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAD05R /* Audara/Services/PinePodsAdSkipPlaylists.swift */; };
+		PPAD90B /* Audara/Views/AdSkipBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAD90R /* Audara/Views/AdSkipBadge.swift */; };
+		PPAP01B /* Audara/Services/PinePodsDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAP01R /* Audara/Services/PinePodsDTOs.swift */; };
+		PPAP02B /* Audara/Services/PinePodsAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAP02R /* Audara/Services/PinePodsAPIClient.swift */; };
+		PPMT01B /* Audara/Services/PinePodsMatching.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPMT01R /* Audara/Services/PinePodsMatching.swift */; };
+		PPSY01B /* Audara/Services/PinePodsSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPSY01R /* Audara/Services/PinePodsSync.swift */; };
+		PPUI01B /* Audara/ViewModels/PinePodsViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPUI01R /* Audara/ViewModels/PinePodsViewModels.swift */; };
+		PPUI02B /* Audara/Views/PinePodsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPUI02R /* Audara/Views/PinePodsSettingsView.swift */; };
+		PPW301B /* Audara/Services/AdRangeWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPW301R /* Audara/Services/AdRangeWire.swift */; };
+		PPW301W /* Audara/Services/AdRangeWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPW301R /* Audara/Services/AdRangeWire.swift */; };
+		PPW302B /* Audara/Services/WatchAdRangesSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPW302R /* Audara/Services/WatchAdRangesSync.swift */; };
+		PPW303B /* Audara/Services/AdSegmentNormalizer+PinePods.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPW303R /* Audara/Services/AdSegmentNormalizer+PinePods.swift */; };
+		PPW304W /* Audara/Services/AdSkipController.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPAD01R /* Audara/Services/AdSkipController.swift */; };
+		PRIVACY0001 /* Audara/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = PRIVACY0002 /* Audara/PrivacyInfo.xcprivacy */; };
+		PRIVACY0003 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = PRIVACY0004 /* PrivacyInfo.xcprivacy */; };
+		PRPL01B /* Audara/Services/PlaybackReplayPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = PRPL01R /* Audara/Services/PlaybackReplayPolicy.swift */; };
+		PSPD01B /* Audara/Services/PlaybackSpeedSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = PSPD01R /* Audara/Services/PlaybackSpeedSync.swift */; };
+		RL0002 /* Audara/Services/RemoteLogUploader.swift in Sources */ = {isa = PBXBuildFile; fileRef = RL0001 /* Audara/Services/RemoteLogUploader.swift */; };
+		RL0004 /* Audara/Services/RemoteLogRedactor.swift in Sources */ = {isa = PBXBuildFile; fileRef = RL0003 /* Audara/Services/RemoteLogRedactor.swift */; };
+		RL0006 /* Audara/Services/RemoteLogWatchRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = RL0005 /* Audara/Services/RemoteLogWatchRelay.swift */; };
+		RL0008 /* Audara/Services/RemoteLogs.swift in Sources */ = {isa = PBXBuildFile; fileRef = RL0007 /* Audara/Services/RemoteLogs.swift */; };
+		RL0010 /* Audara/Views/RemoteLogSettingsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = RL0009 /* Audara/Views/RemoteLogSettingsSection.swift */; };
+		RT0002 /* Audara/Services/RemoteTelemetry.swift in Sources */ = {isa = PBXBuildFile; fileRef = RT0001 /* Audara/Services/RemoteTelemetry.swift */; };
+		STAP01B /* Audara/Services/StorytellerDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = STAP01R /* Audara/Services/StorytellerDTOs.swift */; };
+		STAP02B /* Audara/Services/StorytellerAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = STAP02R /* Audara/Services/StorytellerAPIClient.swift */; };
+		STAP03B /* Audara/Services/StorytellerAccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = STAP03R /* Audara/Services/StorytellerAccountStore.swift */; };
+		STIM01B /* Audara/Services/StorytellerDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = STIM01R /* Audara/Services/StorytellerDownloadManager.swift */; };
+		STIM02B /* Audara/Services/StorytellerImportCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = STIM02R /* Audara/Services/StorytellerImportCoordinator.swift */; };
+		STLR01B /* Audara/Services/ExternalLinkRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = STLR01R /* Audara/Services/ExternalLinkRepository.swift */; };
+		STPM01B /* Audara/Services/StorytellerPositionMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = STPM01R /* Audara/Services/StorytellerPositionMapper.swift */; };
+		STPM02B /* Audara/Services/StorytellerZip.swift in Sources */ = {isa = PBXBuildFile; fileRef = STPM02R /* Audara/Services/StorytellerZip.swift */; };
+		STPM03B /* Audara/Services/StorytellerReadaloudIndexBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = STPM03R /* Audara/Services/StorytellerReadaloudIndexBuilder.swift */; };
+		STSY01B /* Audara/Services/StorytellerSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = STSY01R /* Audara/Services/StorytellerSync.swift */; };
+		STUI01B /* Audara/ViewModels/StorytellerViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUI01R /* Audara/ViewModels/StorytellerViewModels.swift */; };
+		STUI02B /* Audara/Views/StorytellerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUI02R /* Audara/Views/StorytellerSettingsView.swift */; };
+		STUI03B /* Audara/Views/StorytellerImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUI03R /* Audara/Views/StorytellerImportView.swift */; };
+		UT0002 /* Audara/Utilities/UITimings.swift in Sources */ = {isa = PBXBuildFile; fileRef = UT0001 /* Audara/Utilities/UITimings.swift */; };
+		WC1001 /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = WC1002 /* WatchConnectivity.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9D9A7C66D482E0CDA9CD2531 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0011 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA9F52C1AF2B465FC7ED71BB;
+			remoteInfo = AudaraComplication;
+		};
+		ADB7004A1B2C3D4E5F607181 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0011 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0007;
+			remoteInfo = Audara;
+		};
+		D4B404F52E5FDA1C00457B86 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0011 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4B404E72E5FDA1A00457B86;
+			remoteInfo = "AudaraWatchApp Watch App";
+		};
+		D4B404FF2E5FDA1C00457B86 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0011 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4B404E72E5FDA1A00457B86;
+			remoteInfo = "AudaraWatchApp Watch App";
+		};
+		D4B405062E5FDA1C00457B86 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0011 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4B404E72E5FDA1A00457B86;
+			remoteInfo = "AudaraWatchApp Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		76F0A41171E3C27A2C9EAE44 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8133282D33D1487204DB9727 /* AudaraComplication.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B405092E5FDA1C00457B86 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				D4B405082E5FDA1C00457B86 /* AudaraWatchApp Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0194011C2E8EE0DD077341CC /* CachedAsyncImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CachedAsyncImage.swift; path = Audara/Utilities/CachedAsyncImage.swift; sourceTree = "<group>"; };
+		01A4844C3A7CDAE400AA77EF /* Audara/Views/WideSplitLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/WideSplitLayout.swift; sourceTree = SOURCE_ROOT; };
+		0C292A62A666848CE43E0000 /* Audara/Models/PlaybackCompletionPolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Models/PlaybackCompletionPolicy.swift; sourceTree = SOURCE_ROOT; };
+		0F29A17B6551858B5095BB48 /* Audara/Services/PodcastDownloadManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Services/PodcastDownloadManager.swift; sourceTree = SOURCE_ROOT; };
+		15BA325A50FFF14487346984 /* Audara/ViewModels/AdaptiveNavigationModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/AdaptiveNavigationModel.swift; sourceTree = SOURCE_ROOT; };
+		160D98C7B4F690EB099AEB43 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		1696CF4B084894297034A718 /* Audara/Views/SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		1A0DC7650863569908F467F4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		205D7CD6541155173603A6B6 /* Audara/Views/HomeContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/HomeContentView.swift; sourceTree = SOURCE_ROOT; };
+		21DD9C55718B457BB368665D /* Audara/ViewModels/PodcastDiscoveryViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/PodcastDiscoveryViewModel.swift; sourceTree = SOURCE_ROOT; };
+		246B8C9517064B6DF49CFB1F /* DataExportService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataExportService.swift; path = Audara/Services/DataExportService.swift; sourceTree = "<group>"; };
+		2F33828DF73101C876BF06B3 /* EpisodeRowActions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EpisodeRowActions.swift; sourceTree = "<group>"; };
+		323E16B130C546FEF3107900 /* SyncErrorHandling.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SyncErrorHandling.swift; path = Audara/Services/SyncErrorHandling.swift; sourceTree = "<group>"; };
+		40EAE57AB9076062AEAA9A70 /* Audara/Views/PodcastPreviewView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/PodcastPreviewView.swift; sourceTree = SOURCE_ROOT; };
+		4A105F68A0D7405E9F6A5201 /* Audara/Views/PlaylistLibraryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/PlaylistLibraryView.swift; sourceTree = SOURCE_ROOT; };
+		4BE67BA8B38E400AB86E5BA8 /* PlaceholderArtworkGenerator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlaceholderArtworkGenerator.swift; path = Audara/Utilities/PlaceholderArtworkGenerator.swift; sourceTree = "<group>"; };
+		4F4E82C97FACF24541A5784E /* Audara/Utilities/FeatureFlags.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/FeatureFlags.swift; sourceTree = SOURCE_ROOT; };
+		56AA4C7B85B46F7EB1535D20 /* Audara/Views/HomeFeedRows.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/HomeFeedRows.swift; sourceTree = SOURCE_ROOT; };
+		5783805EE0E8462FBDF0EAC7 /* Audara/Views/PodcastDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/PodcastDetailView.swift; sourceTree = SOURCE_ROOT; };
+		5BE248F72E45E56F8735C2D0 /* Audara/Utilities/ChecksumCache.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/ChecksumCache.swift; sourceTree = SOURCE_ROOT; };
+		631EBE87195E4C8FB5020528 /* Audara/Views/WatchSyncSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/WatchSyncSettingsView.swift; sourceTree = SOURCE_ROOT; };
+		667CAE7BAFCB711FA5076C25 /* Audara/Utilities/HTMLToAttributedString.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/HTMLToAttributedString.swift; sourceTree = SOURCE_ROOT; };
+		66F745133A39176E8E8C7DB8 /* PodcastViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PodcastViewModel.swift; path = Audara/ViewModels/PodcastViewModel.swift; sourceTree = "<group>"; };
+		699C04B68CF85FDCBDD5FDC5 /* Audara/Views/PodcastDiscoveryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/PodcastDiscoveryView.swift; sourceTree = SOURCE_ROOT; };
+		6C7D8E9F0A1B2C3D4E5F6071 /* RuleChip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RuleChip.swift; sourceTree = "<group>"; };
+		704B13EB64BDB03DBFAEB978 /* Audara/Utilities/ArtworkCache.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/ArtworkCache.swift; sourceTree = SOURCE_ROOT; };
+		79DA6852D70A4C475510684C /* Audara/AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/AppDelegate.swift; sourceTree = SOURCE_ROOT; };
+		7F05D18A7C32637F8D5FE1E9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		80ED468C2E97591889D14C1E /* Audara/Views/WideLibraryPanes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/WideLibraryPanes.swift; sourceTree = SOURCE_ROOT; };
+		8377474EE09AEED974297539 /* Audara/Views/PodcastSubscriptionsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/PodcastSubscriptionsView.swift; sourceTree = SOURCE_ROOT; };
+		852C4AFC1D73410692E53B90 /* Audara/Views/AudiobookSegmentSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/AudiobookSegmentSyncView.swift; sourceTree = SOURCE_ROOT; };
+		8E0E6C60402C8A6E44EDC913 /* DataImportService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataImportService.swift; path = Audara/Services/DataImportService.swift; sourceTree = "<group>"; };
+		96CD65D2C9984BB09E65736C /* Audara/Views/CategoryPodcastListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/CategoryPodcastListView.swift; sourceTree = SOURCE_ROOT; };
+		9CA902FD2F8F3CDD16C2672E /* Audara/Views/MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/MainTabView.swift; sourceTree = SOURCE_ROOT; };
+		A1B2C3D4E5F60718293A4B5C /* Audara/Views/ScrollTitleSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/ScrollTitleSupport.swift; sourceTree = SOURCE_ROOT; };
+		A1E1CE0FA9C9CD8E3198277B /* ExportTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExportTypes.swift; path = Audara/Services/ExportTypes.swift; sourceTree = "<group>"; };
+		A7B0C1D2E3F40123456789AB /* Audara/Services/AudiobookSegmentationRepairService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/AudiobookSegmentationRepairService.swift; sourceTree = SOURCE_ROOT; };
+		A7B0C1D2E3F4012345678AD1 /* Audara/Services/NeroChapterParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/NeroChapterParser.swift; sourceTree = SOURCE_ROOT; };
+		A9F04E3B1C2D4E5F60718294 /* Audara/Utilities/PodcastEpisodeOrdering.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/PodcastEpisodeOrdering.swift; sourceTree = SOURCE_ROOT; };
+		AA0001 /* Audara.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Audara.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA1002 /* Audara/AudaraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/AudaraApp.swift; sourceTree = SOURCE_ROOT; };
+		AA1006 /* Audara/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Audara/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		AA1008 /* Audara/Preview Content/Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Audara/Preview Content/Preview Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		AA2001 /* Audara/Services/PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PersistenceController.swift; sourceTree = SOURCE_ROOT; };
+		AA2002 /* Audara/Services/AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/AudioManager.swift; sourceTree = SOURCE_ROOT; };
+		AA2003 /* Audara/Services/CloudKitSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/CloudKitSyncManager.swift; sourceTree = SOURCE_ROOT; };
+		AA2004 /* Audara/ViewModels/LibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/LibraryViewModel.swift; sourceTree = SOURCE_ROOT; };
+		AA2005 /* Audara/ViewModels/PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/PlayerViewModel.swift; sourceTree = SOURCE_ROOT; };
+		AA2006 /* Audara/Models/DataModel.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Audara/Models/DataModel.xcdatamodeld; sourceTree = SOURCE_ROOT; };
+		AA2007 /* Audara/Services/SiriShortcutsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/SiriShortcutsManager.swift; sourceTree = SOURCE_ROOT; };
+		AA2008 /* Audara/Services/MediaPlayerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/MediaPlayerManager.swift; sourceTree = SOURCE_ROOT; };
+		AA2009 /* Audara/Services/WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/WatchConnectivityManager.swift; sourceTree = SOURCE_ROOT; };
+		AA2009A /* Audara/Services/AudioSessionHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/AudioSessionHelper.swift; sourceTree = SOURCE_ROOT; };
+		AA2020 /* Audara/Services/PerformanceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PerformanceManager.swift; sourceTree = SOURCE_ROOT; };
+		AA2021 /* Audara/Services/WatchSyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/WatchSyncCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		AA2024 /* Audara/Services/WatchSyncCoordinator+EpisodeSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Services/WatchSyncCoordinator+EpisodeSync.swift"; sourceTree = SOURCE_ROOT; };
+		AA2026 /* Audara/Services/WatchSyncCoordinator+WatchCommunication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Services/WatchSyncCoordinator+WatchCommunication.swift"; sourceTree = SOURCE_ROOT; };
+		AA2028 /* Audara/Services/WatchSyncCoordinator+Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Services/WatchSyncCoordinator+Diagnostics.swift"; sourceTree = SOURCE_ROOT; };
+		AA3001 /* Audara/Models/Audiobook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Models/Audiobook.swift; sourceTree = SOURCE_ROOT; };
+		AA3004 /* Audara/Models/WatchSyncState+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Models/WatchSyncState+Extension.swift"; sourceTree = SOURCE_ROOT; };
+		AA3009 /* Audara/Views/SyncProgressLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/SyncProgressLine.swift; sourceTree = SOURCE_ROOT; };
+		AA3011 /* Audara/Views/SyncDiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/SyncDiagnosticsView.swift; sourceTree = SOURCE_ROOT; };
+		AA3051 /* Audara/Models/EpisodeWatchSyncState+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Models/EpisodeWatchSyncState+Extension.swift"; sourceTree = SOURCE_ROOT; };
+		AA3061 /* Audara/Views/EpisodeWatchSyncChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/EpisodeWatchSyncChip.swift; sourceTree = SOURCE_ROOT; };
+		AA3090 /* Audara/Services/WatchDiagnosticLogPoller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/WatchDiagnosticLogPoller.swift; sourceTree = SOURCE_ROOT; };
+		AA60EF58A2CB13F54DEF491F /* Audara/Views/EpisodeListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/EpisodeListView.swift; sourceTree = SOURCE_ROOT; };
+		AADA846A32C3BB81E3C29B62 /* Audara/Views/EpisodePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/EpisodePreviewView.swift; sourceTree = SOURCE_ROOT; };
+		AAF001 /* Audara/Models/Playlist+WatchSyncProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Models/Playlist+WatchSyncProgress.swift"; sourceTree = SOURCE_ROOT; };
+		AC240002 /* Audara/Models/PlaybackSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Models/PlaybackSection.swift; sourceTree = SOURCE_ROOT; };
+		ACA1000A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Models/AppAccentEnvironment.swift; sourceTree = SOURCE_ROOT; };
+		AD1001AD1001AD1001AD1001 /* Audara/Services/Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/Log.swift; sourceTree = SOURCE_ROOT; };
+		ADB1001B /* Audara/Views/AudiobookDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/AudiobookDetailView.swift; sourceTree = SOURCE_ROOT; };
+		ADB1002B /* Audara/Views/ChapterListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/ChapterListView.swift; sourceTree = SOURCE_ROOT; };
+		ADB7001A1B2C3D4E5F607181 /* AudaraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AudaraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AI1002 /* Audara/Services/AudiobookImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/AudiobookImportService.swift; sourceTree = SOURCE_ROOT; };
+		AP1002 /* Audara/Models/AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Models/AppPreferences.swift; sourceTree = SOURCE_ROOT; };
+		B0A1C2D3E4F5678901234002 /* Audara/Views/BookmarkListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/BookmarkListView.swift; sourceTree = SOURCE_ROOT; };
+		B4240B1661625784246E8387 /* Audara/Services/PodcastDiscoveryService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Services/PodcastDiscoveryService.swift; sourceTree = SOURCE_ROOT; };
+		B7E1D0A1C2F34A5B8C6D7E00 /* Audara/Services/EpisodeDownloadProgressStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Services/EpisodeDownloadProgressStore.swift; sourceTree = SOURCE_ROOT; };
+		BA2766EC75BDC3A54D3277F1 /* AudaraComplication.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AudaraComplication.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB02BB02BB02BB02BB02BB02 /* ImportOrderReviewSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImportOrderReviewSheet.swift; path = Audara/Views/ImportOrderReviewSheet.swift; sourceTree = "<group>"; };
+		BB1002 /* Audara/Views/DocumentPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/DocumentPicker.swift; sourceTree = SOURCE_ROOT; };
+		BB1006 /* Audara/Views/LogoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/LogoView.swift; sourceTree = SOURCE_ROOT; };
+		BB1008 /* Audara/Views/AudiobookRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/AudiobookRow.swift; sourceTree = SOURCE_ROOT; };
+		BB1010 /* Audara/Views/ImportProgressOverlay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/ImportProgressOverlay.swift; sourceTree = SOURCE_ROOT; };
+		C1E96E01E8EE0DD07341CD01 /* Audara/Utilities/ChecksumHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/ChecksumHelper.swift; sourceTree = SOURCE_ROOT; };
+		C206F2D493F5F3CDD4416BF2 /* AboutView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AboutView.swift; path = Audara/Views/AboutView.swift; sourceTree = SOURCE_ROOT; };
+		C4296A19EEAD6464FE6AFC0B /* Audara/Services/DeferredStartupCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Services/DeferredStartupCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		CC002CCAD58D23398465D366 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CEBC157F4430BEE57F251730 /* Audara/Services/NetworkMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Services/NetworkMonitor.swift; sourceTree = SOURCE_ROOT; };
+		CEF721DB3D245FDF8BE057A6 /* Audara/Views/SyncErrorSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/SyncErrorSheet.swift; sourceTree = "<group>"; };
+		COMP0001A1B2C3D4E5F60002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D168C44B06C74F529A44143F /* Audara/Views/MartianTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/MartianTheme.swift; sourceTree = SOURCE_ROOT; };
+		D45939A52F39257F00530D2E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Audara/Info.plist; sourceTree = "<group>"; };
+		D4A4B56A2E61E5350042CCF8 /* Audara/Views/FullScreenPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/FullScreenPlayerView.swift; sourceTree = SOURCE_ROOT; };
+		D4A4B56B2E61E5350042CCF8 /* Audara/Views/MiniPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/MiniPlayerView.swift; sourceTree = SOURCE_ROOT; };
+		D4A4B56E2E61E5540042CCF8 /* Audara/ViewModels/PlayerPresentationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/PlayerPresentationViewModel.swift; sourceTree = SOURCE_ROOT; };
+		D4B404E82E5FDA1A00457B86 /* AudaraWatchApp Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AudaraWatchApp Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4B404F42E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AudaraWatchApp Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4B404FE2E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AudaraWatchApp Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4FFC3CE2F03F94C00628A99 /* PodcastEmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PodcastEmptyStateView.swift; path = Audara/Views/PodcastEmptyStateView.swift; sourceTree = SOURCE_ROOT; };
+		DA24CD9AB9EF78D61A5CB8DD /* DataManagementView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataManagementView.swift; path = Audara/Views/DataManagementView.swift; sourceTree = "<group>"; };
+		E156E74EC2A60E529C0C68A5 /* Audara/Models/PreviewPlayableEpisode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Models/PreviewPlayableEpisode.swift; sourceTree = SOURCE_ROOT; };
+		E91A0A7E0000000000000002 /* EpisodeArtwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EpisodeArtwork.swift; path = Audara/Utilities/EpisodeArtwork.swift; sourceTree = "<group>"; };
+		EBB78B6DC8148C56E79057E9 /* Audara/Views/AudiobooksLibraryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Views/AudiobooksLibraryView.swift; sourceTree = SOURCE_ROOT; };
+		EC399C50A8E624A2076602A3 /* AudaraComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AudaraComplication.swift; sourceTree = "<group>"; };
+		EE51D2B46893277ABB385922 /* StorageService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StorageService.swift; path = Audara/Services/StorageService.swift; sourceTree = SOURCE_ROOT; };
+		F2A6B36EA3FA0FFB5836AC92 /* Audara/Utilities/PerformanceLogging.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/PerformanceLogging.swift; sourceTree = SOURCE_ROOT; };
+		F41AFD4D73EE8749F9A7E781 /* Playable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Playable.swift; path = Audara/Models/Playable.swift; sourceTree = "<group>"; };
+		F54A87B6CC586A753660F323 /* AddFeedSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AddFeedSheet.swift; path = Audara/Views/AddFeedSheet.swift; sourceTree = "<group>"; };
+		F69171053CA445C682C03210 /* Audara/Views/AudioProgressSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/AudioProgressSlider.swift; sourceTree = SOURCE_ROOT; };
+		FA129BB3C8E8DDFCF1F3EE76 /* Audara/ViewModels/HomeViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/HomeViewModel.swift; sourceTree = SOURCE_ROOT; };
+		FA72EAF4A692553BABB5541C /* Audara/ViewModels/PodcastDetailViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/PodcastDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		FC233910EAC6714691EC8059 /* PodcastService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PodcastService.swift; path = Audara/Services/PodcastService.swift; sourceTree = "<group>"; };
+		FEED1002 /* Audara/Services/PodcastFeedFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PodcastFeedFetcher.swift; sourceTree = SOURCE_ROOT; };
+		ICBK1002 /* Audara/Services/ICloudBackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/ICloudBackupService.swift; sourceTree = SOURCE_ROOT; };
+		IN1002 /* Intents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Intents.framework; path = System/Library/Frameworks/Intents.framework; sourceTree = SDKROOT; };
+		MK0001 /* Audara/Services/RemoteMetricKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/RemoteMetricKit.swift; sourceTree = SOURCE_ROOT; };
+		OL1002 /* Audara/Services/OpenLibraryMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/OpenLibraryMetadataService.swift; sourceTree = SOURCE_ROOT; };
+		OPML1002 /* Audara/Services/OPMLParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/OPMLParser.swift; sourceTree = SOURCE_ROOT; };
+		OPML2002 /* Audara/Services/OPMLWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/OPMLWriter.swift; sourceTree = SOURCE_ROOT; };
+		PPAC01R /* Audara/Services/PinePodsAccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsAccountStore.swift; sourceTree = SOURCE_ROOT; };
+		PPAD01R /* Audara/Services/AdSkipController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/AdSkipController.swift; sourceTree = SOURCE_ROOT; };
+		PPAD02R /* Audara/Services/PinePodsAdSkipCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsAdSkipCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		PPAD03R /* Audara/Views/AdSkippedBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/AdSkippedBanner.swift; sourceTree = SOURCE_ROOT; };
+		PPAD05R /* Audara/Services/PinePodsAdSkipPlaylists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsAdSkipPlaylists.swift; sourceTree = SOURCE_ROOT; };
+		PPAD90R /* Audara/Views/AdSkipBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/AdSkipBadge.swift; sourceTree = SOURCE_ROOT; };
+		PPAP01R /* Audara/Services/PinePodsDTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsDTOs.swift; sourceTree = SOURCE_ROOT; };
+		PPAP02R /* Audara/Services/PinePodsAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsAPIClient.swift; sourceTree = SOURCE_ROOT; };
+		PPMT01R /* Audara/Services/PinePodsMatching.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsMatching.swift; sourceTree = SOURCE_ROOT; };
+		PPSY01R /* Audara/Services/PinePodsSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PinePodsSync.swift; sourceTree = SOURCE_ROOT; };
+		PPUI01R /* Audara/ViewModels/PinePodsViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/PinePodsViewModels.swift; sourceTree = SOURCE_ROOT; };
+		PPUI02R /* Audara/Views/PinePodsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/PinePodsSettingsView.swift; sourceTree = SOURCE_ROOT; };
+		PPW301R /* Audara/Services/AdRangeWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/AdRangeWire.swift; sourceTree = SOURCE_ROOT; };
+		PPW302R /* Audara/Services/WatchAdRangesSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/WatchAdRangesSync.swift; sourceTree = SOURCE_ROOT; };
+		PPW303R /* Audara/Services/AdSegmentNormalizer+PinePods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audara/Services/AdSegmentNormalizer+PinePods.swift"; sourceTree = SOURCE_ROOT; };
+		PRIVACY0002 /* Audara/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Audara/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		PRIVACY0004 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		PRPL01R /* Audara/Services/PlaybackReplayPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PlaybackReplayPolicy.swift; sourceTree = SOURCE_ROOT; };
+		PSPD01R /* Audara/Services/PlaybackSpeedSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/PlaybackSpeedSync.swift; sourceTree = SOURCE_ROOT; };
+		RL0001 /* Audara/Services/RemoteLogUploader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/RemoteLogUploader.swift; sourceTree = SOURCE_ROOT; };
+		RL0003 /* Audara/Services/RemoteLogRedactor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/RemoteLogRedactor.swift; sourceTree = SOURCE_ROOT; };
+		RL0005 /* Audara/Services/RemoteLogWatchRelay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/RemoteLogWatchRelay.swift; sourceTree = SOURCE_ROOT; };
+		RL0007 /* Audara/Services/RemoteLogs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/RemoteLogs.swift; sourceTree = SOURCE_ROOT; };
+		RL0009 /* Audara/Views/RemoteLogSettingsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/RemoteLogSettingsSection.swift; sourceTree = SOURCE_ROOT; };
+		RT0001 /* Audara/Services/RemoteTelemetry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/RemoteTelemetry.swift; sourceTree = SOURCE_ROOT; };
+		SECRETS001 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		STAP01R /* Audara/Services/StorytellerDTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerDTOs.swift; sourceTree = SOURCE_ROOT; };
+		STAP02R /* Audara/Services/StorytellerAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerAPIClient.swift; sourceTree = SOURCE_ROOT; };
+		STAP03R /* Audara/Services/StorytellerAccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerAccountStore.swift; sourceTree = SOURCE_ROOT; };
+		STIM01R /* Audara/Services/StorytellerDownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerDownloadManager.swift; sourceTree = SOURCE_ROOT; };
+		STIM02R /* Audara/Services/StorytellerImportCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerImportCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		STLR01R /* Audara/Services/ExternalLinkRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/ExternalLinkRepository.swift; sourceTree = SOURCE_ROOT; };
+		STPM01R /* Audara/Services/StorytellerPositionMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerPositionMapper.swift; sourceTree = SOURCE_ROOT; };
+		STPM02R /* Audara/Services/StorytellerZip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerZip.swift; sourceTree = SOURCE_ROOT; };
+		STPM03R /* Audara/Services/StorytellerReadaloudIndexBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerReadaloudIndexBuilder.swift; sourceTree = SOURCE_ROOT; };
+		STSY01R /* Audara/Services/StorytellerSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Services/StorytellerSync.swift; sourceTree = SOURCE_ROOT; };
+		STUI01R /* Audara/ViewModels/StorytellerViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/ViewModels/StorytellerViewModels.swift; sourceTree = SOURCE_ROOT; };
+		STUI02R /* Audara/Views/StorytellerSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/StorytellerSettingsView.swift; sourceTree = SOURCE_ROOT; };
+		STUI03R /* Audara/Views/StorytellerImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Views/StorytellerImportView.swift; sourceTree = SOURCE_ROOT; };
+		UT0001 /* Audara/Utilities/UITimings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audara/Utilities/UITimings.swift; sourceTree = SOURCE_ROOT; };
+		WC1002 /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A0DARA1401 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AGENTS.md,
+				backups_archived/ComplicationController.swift.bak,
+				backups_archived/WatchAudioManager.swift.backup,
+				backups_archived/WatchBookmarkView.swift.bak,
+				backups_archived/WatchChapterView.swift.bak,
+				backups_archived/WatchContentView.swift.bak,
+				backups_archived/WatchLocalFilesView.swift.bak,
+				backups_archived/WatchViewModel.swift.bak,
+			);
+			target = D4B404E72E5FDA1A00457B86 /* AudaraWatchApp Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		ADB7002A1B2C3D4E5F607181 /* AudaraTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = AudaraTests; sourceTree = "<group>"; };
+		D4B404E92E5FDA1A00457B86 /* AudaraWatchApp Watch App */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A0DARA1401 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "AudaraWatchApp Watch App"; sourceTree = "<group>"; };
+		D4B404F72E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "AudaraWatchApp Watch AppTests"; sourceTree = "<group>"; };
+		D4B405012E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "AudaraWatchApp Watch AppUITests"; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4FFC3C72F034D3500628A99 /* FeedKit in Frameworks */,
+				WC1001 /* WatchConnectivity.framework in Frameworks */,
+				IN1001 /* Intents.framework in Frameworks */,
+				D4FFC3C92F034D3500628A99 /* XMLKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADB700AA1B2C3D4E5F607181 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404E52E5FDA1A00457B86 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404F12E5FDA1C00457B86 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404FB2E5FDA1C00457B86 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D74D5943C1077CCD9F0CF02E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				944E55BDA9249F2C36A6790C /* Foundation.framework in Frameworks */,
+				1654F1B7BC5AD319D78C892F /* WidgetKit.framework in Frameworks */,
+				6158F730E4CD798C1A5FC4B9 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0460D6388628B2BAED9BCA58 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F41AFD4D73EE8749F9A7E781 /* Playable.swift */,
+				0C292A62A666848CE43E0000 /* Audara/Models/PlaybackCompletionPolicy.swift */,
+				E156E74EC2A60E529C0C68A5 /* Audara/Models/PreviewPlayableEpisode.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		0CFCC76868DF8F12FB34E168 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				66F745133A39176E8E8C7DB8 /* PodcastViewModel.swift */,
+				21DD9C55718B457BB368665D /* Audara/ViewModels/PodcastDiscoveryViewModel.swift */,
+				FA129BB3C8E8DDFCF1F3EE76 /* Audara/ViewModels/HomeViewModel.swift */,
+				FA72EAF4A692553BABB5541C /* Audara/ViewModels/PodcastDetailViewModel.swift */,
+			);
+			name = ViewModels;
+			sourceTree = "<group>";
+		};
+		30CBC051D939BA612378BC35 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2F33828DF73101C876BF06B3 /* EpisodeRowActions.swift */,
+				6C7D8E9F0A1B2C3D4E5F6071 /* RuleChip.swift */,
+			);
+			name = Components;
+			path = Audara/Views/Components;
+			sourceTree = "<group>";
+		};
+		4F07581807B7F63FC6CFFCA1 /* Audara */ = {
+			isa = PBXGroup;
+			children = (
+				D45939A52F39257F00530D2E /* Info.plist */,
+				0460D6388628B2BAED9BCA58 /* Models */,
+				67B03BFC9C2EC067496F4A2B /* Services */,
+				0CFCC76868DF8F12FB34E168 /* ViewModels */,
+				B3F71CF083F8A2735AB8543A /* Views */,
+				79DA6852D70A4C475510684C /* Audara/AppDelegate.swift */,
+				D19C723668DACD3340542EAD /* Utilities */,
+			);
+			name = Audara;
+			sourceTree = "<group>";
+		};
+		67B03BFC9C2EC067496F4A2B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FC233910EAC6714691EC8059 /* PodcastService.swift */,
+				0F29A17B6551858B5095BB48 /* Audara/Services/PodcastDownloadManager.swift */,
+				B7E1D0A1C2F34A5B8C6D7E00 /* Audara/Services/EpisodeDownloadProgressStore.swift */,
+				EE51D2B46893277ABB385922 /* StorageService.swift */,
+				C4296A19EEAD6464FE6AFC0B /* Audara/Services/DeferredStartupCoordinator.swift */,
+				B4240B1661625784246E8387 /* Audara/Services/PodcastDiscoveryService.swift */,
+				CEBC157F4430BEE57F251730 /* Audara/Services/NetworkMonitor.swift */,
+				323E16B130C546FEF3107900 /* SyncErrorHandling.swift */,
+				A1E1CE0FA9C9CD8E3198277B /* ExportTypes.swift */,
+				246B8C9517064B6DF49CFB1F /* DataExportService.swift */,
+				8E0E6C60402C8A6E44EDC913 /* DataImportService.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		6EFF4E5F4FE54298C200FCA6 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				1A0DC7650863569908F467F4 /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		AA0003 = {
+			isa = PBXGroup;
+			children = (
+				SECRETS001 /* Secrets.xcconfig */,
+				D4A4B56E2E61E5540042CCF8 /* Audara/ViewModels/PlayerPresentationViewModel.swift */,
+				F69171053CA445C682C03210 /* Audara/Views/AudioProgressSlider.swift */,
+				D4A4B56A2E61E5350042CCF8 /* Audara/Views/FullScreenPlayerView.swift */,
+				D4A4B56B2E61E5350042CCF8 /* Audara/Views/MiniPlayerView.swift */,
+				AADA846A32C3BB81E3C29B62 /* Audara/Views/EpisodePreviewView.swift */,
+				AA0005,
+				D4B404E92E5FDA1A00457B86 /* AudaraWatchApp Watch App */,
+				ADB7002A1B2C3D4E5F607181 /* AudaraTests */,
+				D4B404F72E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests */,
+				D4B405012E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests */,
+				AA0004 /* Products */,
+				D4216CB42E5FA1E0001BDF85 /* Recovered References */,
+				4F07581807B7F63FC6CFFCA1 /* Audara */,
+				C05AB7838F3A47745BC87CD1 /* Frameworks */,
+				B389692823771AAB84E1E397 /* AudaraComplication */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0001 /* Audara.app */,
+				ADB7001A1B2C3D4E5F607181 /* AudaraTests.xctest */,
+				D4B404E82E5FDA1A00457B86 /* AudaraWatchApp Watch App.app */,
+				D4B404F42E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests.xctest */,
+				D4B404FE2E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests.xctest */,
+				BA2766EC75BDC3A54D3277F1 /* AudaraComplication.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0005 = {
+			isa = PBXGroup;
+			children = (
+				AA1002 /* Audara/AudaraApp.swift */,
+				AA1006 /* Audara/Assets.xcassets */,
+				PRIVACY0002 /* Audara/PrivacyInfo.xcprivacy */,
+				AA0006 /* Preview Content */,
+				AA2030 /* Services */,
+				AA2031 /* ViewModels */,
+				AA2032 /* Models */,
+				AA2033 /* Views */,
+			);
+			sourceTree = SOURCE_ROOT;
+		};
+		AA0006 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				AA1008 /* Audara/Preview Content/Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		AA2030 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA2001 /* Audara/Services/PersistenceController.swift */,
+				AA2002 /* Audara/Services/AudioManager.swift */,
+				PSPD01R /* Audara/Services/PlaybackSpeedSync.swift */,
+				PRPL01R /* Audara/Services/PlaybackReplayPolicy.swift */,
+				AA2003 /* Audara/Services/CloudKitSyncManager.swift */,
+				AA2007 /* Audara/Services/SiriShortcutsManager.swift */,
+				AA2008 /* Audara/Services/MediaPlayerManager.swift */,
+				AA2009 /* Audara/Services/WatchConnectivityManager.swift */,
+				AD1001AD1001AD1001AD1001 /* Audara/Services/Log.swift */,
+				OL1002 /* Audara/Services/OpenLibraryMetadataService.swift */,
+				AA2021 /* Audara/Services/WatchSyncCoordinator.swift */,
+				AA3090 /* Audara/Services/WatchDiagnosticLogPoller.swift */,
+				RL0001 /* Audara/Services/RemoteLogUploader.swift */,
+				MK0001 /* Audara/Services/RemoteMetricKit.swift */,
+				RT0001 /* Audara/Services/RemoteTelemetry.swift */,
+				RL0003 /* Audara/Services/RemoteLogRedactor.swift */,
+				RL0005 /* Audara/Services/RemoteLogWatchRelay.swift */,
+				RL0007 /* Audara/Services/RemoteLogs.swift */,
+				AA2024 /* Audara/Services/WatchSyncCoordinator+EpisodeSync.swift */,
+				AA2026 /* Audara/Services/WatchSyncCoordinator+WatchCommunication.swift */,
+				AA2028 /* Audara/Services/WatchSyncCoordinator+Diagnostics.swift */,
+				A7B0C1D2E3F40123456789AB /* Audara/Services/AudiobookSegmentationRepairService.swift */,
+				A7B0C1D2E3F4012345678AD1 /* Audara/Services/NeroChapterParser.swift */,
+			);
+			path = Services;
+			sourceTree = SOURCE_ROOT;
+		};
+		AA2031 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA2004 /* Audara/ViewModels/LibraryViewModel.swift */,
+				AA2005 /* Audara/ViewModels/PlayerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = SOURCE_ROOT;
+		};
+		AA2032 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA2006 /* Audara/Models/DataModel.xcdatamodeld */,
+				ACA1000A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift */,
+				AA3001 /* Audara/Models/Audiobook.swift */,
+				AC240002 /* Audara/Models/PlaybackSection.swift */,
+				AA3004 /* Audara/Models/WatchSyncState+Extension.swift */,
+				AA3051 /* Audara/Models/EpisodeWatchSyncState+Extension.swift */,
+				AAF001 /* Audara/Models/Playlist+WatchSyncProgress.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+			usesTabs = 0;
+		};
+		AA2033 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D4FFC3CE2F03F94C00628A99 /* PodcastEmptyStateView.swift */,
+				AA60EF58A2CB13F54DEF491F /* Audara/Views/EpisodeListView.swift */,
+				56AA4C7B85B46F7EB1535D20 /* Audara/Views/HomeFeedRows.swift */,
+				A1B2C3D4E5F60718293A4B5C /* Audara/Views/ScrollTitleSupport.swift */,
+				AA3009 /* Audara/Views/SyncProgressLine.swift */,
+				AA3011 /* Audara/Views/SyncDiagnosticsView.swift */,
+				RL0009 /* Audara/Views/RemoteLogSettingsSection.swift */,
+				AA3061 /* Audara/Views/EpisodeWatchSyncChip.swift */,
+				D168C44B06C74F529A44143F /* Audara/Views/MartianTheme.swift */,
+				631EBE87195E4C8FB5020528 /* Audara/Views/WatchSyncSettingsView.swift */,
+				852C4AFC1D73410692E53B90 /* Audara/Views/AudiobookSegmentSyncView.swift */,
+			);
+			path = Views;
+			sourceTree = SOURCE_ROOT;
+		};
+		B389692823771AAB84E1E397 /* AudaraComplication */ = {
+			isa = PBXGroup;
+			children = (
+				EC399C50A8E624A2076602A3 /* AudaraComplication.swift */,
+				CC002CCAD58D23398465D366 /* Info.plist */,
+				COMP0001A1B2C3D4E5F60002 /* Assets.xcassets */,
+				PRIVACY0004 /* PrivacyInfo.xcprivacy */,
+			);
+			path = AudaraComplication;
+			sourceTree = "<group>";
+		};
+		B3F71CF083F8A2735AB8543A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F54A87B6CC586A753660F323 /* AddFeedSheet.swift */,
+				BB02BB02BB02BB02BB02BB02 /* ImportOrderReviewSheet.swift */,
+				9CA902FD2F8F3CDD16C2672E /* Audara/Views/MainTabView.swift */,
+				80ED468C2E97591889D14C1E /* Audara/Views/WideLibraryPanes.swift */,
+				01A4844C3A7CDAE400AA77EF /* Audara/Views/WideSplitLayout.swift */,
+				15BA325A50FFF14487346984 /* Audara/ViewModels/AdaptiveNavigationModel.swift */,
+				205D7CD6541155173603A6B6 /* Audara/Views/HomeContentView.swift */,
+				EBB78B6DC8148C56E79057E9 /* Audara/Views/AudiobooksLibraryView.swift */,
+				BB1002 /* Audara/Views/DocumentPicker.swift */,
+				BB1006 /* Audara/Views/LogoView.swift */,
+				BB1008 /* Audara/Views/AudiobookRow.swift */,
+				ADB1001B /* Audara/Views/AudiobookDetailView.swift */,
+				ADB1002B /* Audara/Views/ChapterListView.swift */,
+				BB1010 /* Audara/Views/ImportProgressOverlay.swift */,
+				8377474EE09AEED974297539 /* Audara/Views/PodcastSubscriptionsView.swift */,
+				4A105F68A0D7405E9F6A5201 /* Audara/Views/PlaylistLibraryView.swift */,
+				1696CF4B084894297034A718 /* Audara/Views/SettingsView.swift */,
+				B0A1C2D3E4F5678901234002 /* Audara/Views/BookmarkListView.swift */,
+				699C04B68CF85FDCBDD5FDC5 /* Audara/Views/PodcastDiscoveryView.swift */,
+				96CD65D2C9984BB09E65736C /* Audara/Views/CategoryPodcastListView.swift */,
+				40EAE57AB9076062AEAA9A70 /* Audara/Views/PodcastPreviewView.swift */,
+				5783805EE0E8462FBDF0EAC7 /* Audara/Views/PodcastDetailView.swift */,
+				CEF721DB3D245FDF8BE057A6 /* Audara/Views/SyncErrorSheet.swift */,
+				DA24CD9AB9EF78D61A5CB8DD /* DataManagementView.swift */,
+				C206F2D493F5F3CDD4416BF2 /* AboutView.swift */,
+				30CBC051D939BA612378BC35 /* Components */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		C05AB7838F3A47745BC87CD1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6EFF4E5F4FE54298C200FCA6 /* watchOS */,
+				7F05D18A7C32637F8D5FE1E9 /* WidgetKit.framework */,
+				160D98C7B4F690EB099AEB43 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D19C723668DACD3340542EAD /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				F2A6B36EA3FA0FFB5836AC92 /* Audara/Utilities/PerformanceLogging.swift */,
+				UT0001 /* Audara/Utilities/UITimings.swift */,
+				4F4E82C97FACF24541A5784E /* Audara/Utilities/FeatureFlags.swift */,
+				A9F04E3B1C2D4E5F60718294 /* Audara/Utilities/PodcastEpisodeOrdering.swift */,
+				704B13EB64BDB03DBFAEB978 /* Audara/Utilities/ArtworkCache.swift */,
+				667CAE7BAFCB711FA5076C25 /* Audara/Utilities/HTMLToAttributedString.swift */,
+				C1E96E01E8EE0DD07341CD01 /* Audara/Utilities/ChecksumHelper.swift */,
+				5BE248F72E45E56F8735C2D0 /* Audara/Utilities/ChecksumCache.swift */,
+				0194011C2E8EE0DD077341CC /* CachedAsyncImage.swift */,
+				E91A0A7E0000000000000002 /* EpisodeArtwork.swift */,
+				4BE67BA8B38E400AB86E5BA8 /* PlaceholderArtworkGenerator.swift */,
+			);
+			name = Utilities;
+			sourceTree = "<group>";
+		};
+		D4216CB42E5FA1E0001BDF85 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				AA2020 /* Audara/Services/PerformanceManager.swift */,
+				WC1002 /* WatchConnectivity.framework */,
+				IN1002 /* Intents.framework */,
+				AP1002 /* Audara/Models/AppPreferences.swift */,
+				AI1002 /* Audara/Services/AudiobookImportService.swift */,
+				STSY01R /* Audara/Services/StorytellerSync.swift */,
+				STUI03R /* Audara/Views/StorytellerImportView.swift */,
+				STUI02R /* Audara/Views/StorytellerSettingsView.swift */,
+				STUI01R /* Audara/ViewModels/StorytellerViewModels.swift */,
+				STIM02R /* Audara/Services/StorytellerImportCoordinator.swift */,
+				STIM01R /* Audara/Services/StorytellerDownloadManager.swift */,
+				STPM03R /* Audara/Services/StorytellerReadaloudIndexBuilder.swift */,
+				STPM02R /* Audara/Services/StorytellerZip.swift */,
+				STPM01R /* Audara/Services/StorytellerPositionMapper.swift */,
+				STAP03R /* Audara/Services/StorytellerAccountStore.swift */,
+				STAP02R /* Audara/Services/StorytellerAPIClient.swift */,
+				STAP01R /* Audara/Services/StorytellerDTOs.swift */,
+				PPAP01R /* Audara/Services/PinePodsDTOs.swift */,
+				PPAP02R /* Audara/Services/PinePodsAPIClient.swift */,
+				PPAC01R /* Audara/Services/PinePodsAccountStore.swift */,
+				PPMT01R /* Audara/Services/PinePodsMatching.swift */,
+				PPSY01R /* Audara/Services/PinePodsSync.swift */,
+				PPAD03R /* Audara/Views/AdSkippedBanner.swift */,
+				PPAD90R /* Audara/Views/AdSkipBadge.swift */,
+				PPAD02R /* Audara/Services/PinePodsAdSkipCoordinator.swift */,
+				PPAD05R /* Audara/Services/PinePodsAdSkipPlaylists.swift */,
+				PPAD01R /* Audara/Services/AdSkipController.swift */,
+				PPW301R /* Audara/Services/AdRangeWire.swift */,
+				PPW302R /* Audara/Services/WatchAdRangesSync.swift */,
+				PPW303R /* Audara/Services/AdSegmentNormalizer+PinePods.swift */,
+				PPUI01R /* Audara/ViewModels/PinePodsViewModels.swift */,
+				PPUI02R /* Audara/Views/PinePodsSettingsView.swift */,
+				STLR01R /* Audara/Services/ExternalLinkRepository.swift */,
+				AA2009A /* Audara/Services/AudioSessionHelper.swift */,
+				OPML1002 /* Audara/Services/OPMLParser.swift */,
+				OPML2002 /* Audara/Services/OPMLWriter.swift */,
+				ICBK1002 /* Audara/Services/ICloudBackupService.swift */,
+				FEED1002 /* Audara/Services/PodcastFeedFetcher.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0007 /* Audara */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0008 /* Build configuration list for PBXNativeTarget "Audara" */;
+			buildPhases = (
+				AA0009 /* Sources */,
+				AA0002 /* Frameworks */,
+				AA0010 /* Resources */,
+				D4B405092E5FDA1C00457B86 /* Embed Watch Content */,
+				A0DARA1301 /* Stamp source revision */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4B405072E5FDA1C00457B86 /* PBXTargetDependency */,
+			);
+			name = Audara;
+			productName = Audara;
+			productReference = AA0001 /* Audara.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA9F52C1AF2B465FC7ED71BB /* AudaraComplication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F23200B90EFEC10A3334C734 /* Build configuration list for PBXNativeTarget "AudaraComplication" */;
+			buildPhases = (
+				25B2EF294B9896E2E1BA045F /* Sources */,
+				D74D5943C1077CCD9F0CF02E /* Frameworks */,
+				5CBE0E436F28591E51C0B3EB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AudaraComplication;
+			productName = AudaraComplication;
+			productReference = BA2766EC75BDC3A54D3277F1 /* AudaraComplication.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		ADB7003A1B2C3D4E5F607181 /* AudaraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADB7006A1B2C3D4E5F607181 /* Build configuration list for PBXNativeTarget "AudaraTests" */;
+			buildPhases = (
+				ADB7009A1B2C3D4E5F607181 /* Sources */,
+				ADB700AA1B2C3D4E5F607181 /* Frameworks */,
+				ADB700BA1B2C3D4E5F607181 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ADB7005A1B2C3D4E5F607181 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ADB7002A1B2C3D4E5F607181 /* AudaraTests */,
+			);
+			name = AudaraTests;
+			productName = AudaraTests;
+			productReference = ADB7001A1B2C3D4E5F607181 /* AudaraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D4B404E72E5FDA1A00457B86 /* AudaraWatchApp Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4B405102E5FDA1C00457B86 /* Build configuration list for PBXNativeTarget "AudaraWatchApp Watch App" */;
+			buildPhases = (
+				D4B404E42E5FDA1A00457B86 /* Sources */,
+				D4B404E52E5FDA1A00457B86 /* Frameworks */,
+				D4B404E62E5FDA1A00457B86 /* Resources */,
+				76F0A41171E3C27A2C9EAE44 /* Embed App Extensions */,
+				A0DARA1302 /* Stamp source revision */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA6036BD9E27B452741045FA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D4B404E92E5FDA1A00457B86 /* AudaraWatchApp Watch App */,
+			);
+			name = "AudaraWatchApp Watch App";
+			productName = "AudaraWatchApp Watch App";
+			productReference = D4B404E82E5FDA1A00457B86 /* AudaraWatchApp Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D4B404F32E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4B405112E5FDA1C00457B86 /* Build configuration list for PBXNativeTarget "AudaraWatchApp Watch AppTests" */;
+			buildPhases = (
+				D4B404F02E5FDA1C00457B86 /* Sources */,
+				D4B404F12E5FDA1C00457B86 /* Frameworks */,
+				D4B404F22E5FDA1C00457B86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4B404F62E5FDA1C00457B86 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D4B404F72E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests */,
+			);
+			name = "AudaraWatchApp Watch AppTests";
+			productName = "AudaraWatchApp Watch AppTests";
+			productReference = D4B404F42E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D4B404FD2E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4B405122E5FDA1C00457B86 /* Build configuration list for PBXNativeTarget "AudaraWatchApp Watch AppUITests" */;
+			buildPhases = (
+				D4B404FA2E5FDA1C00457B86 /* Sources */,
+				D4B404FB2E5FDA1C00457B86 /* Frameworks */,
+				D4B404FC2E5FDA1C00457B86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4B405002E5FDA1C00457B86 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D4B405012E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests */,
+			);
+			name = "AudaraWatchApp Watch AppUITests";
+			productName = "AudaraWatchApp Watch AppUITests";
+			productReference = D4B404FE2E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0011 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA0007 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					ADB7003A1B2C3D4E5F607181 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AA0007;
+					};
+					D4B404E72E5FDA1A00457B86 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					D4B404F32E5FDA1C00457B86 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D4B404E72E5FDA1A00457B86;
+					};
+					D4B404FD2E5FDA1C00457B86 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D4B404E72E5FDA1A00457B86;
+					};
+				};
+			};
+			buildConfigurationList = AA0012 /* Build configuration list for PBXProject "Audara" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0003;
+			packageReferences = (
+				D4FFC3C52F034D3500628A99 /* XCRemoteSwiftPackageReference "FeedKit" */,
+			);
+			productRefGroup = AA0004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0007 /* Audara */,
+				ADB7003A1B2C3D4E5F607181 /* AudaraTests */,
+				D4B404E72E5FDA1A00457B86 /* AudaraWatchApp Watch App */,
+				D4B404F32E5FDA1C00457B86 /* AudaraWatchApp Watch AppTests */,
+				D4B404FD2E5FDA1C00457B86 /* AudaraWatchApp Watch AppUITests */,
+				AA9F52C1AF2B465FC7ED71BB /* AudaraComplication */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5CBE0E436F28591E51C0B3EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				COMP0001A1B2C3D4E5F60001 /* Assets.xcassets in Resources */,
+				PRIVACY0003 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0010 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1007 /* Audara/Preview Content/Preview Assets.xcassets in Resources */,
+				AA1005 /* Audara/Assets.xcassets in Resources */,
+				PRIVACY0001 /* Audara/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADB700BA1B2C3D4E5F607181 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404E62E5FDA1A00457B86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404F22E5FDA1C00457B86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404FC2E5FDA1C00457B86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A0DARA1301 /* Stamp source revision */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)",
+			);
+			name = "Stamp source revision";
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SourceRevision.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$SRCROOT/scripts/stamp-source-revision\"";
+		};
+		A0DARA1302 /* Stamp source revision */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)",
+			);
+			name = "Stamp source revision";
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SourceRevision.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"$SRCROOT/scripts/stamp-source-revision\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25B2EF294B9896E2E1BA045F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38B2576FFEAE63365F371418 /* AudaraComplication.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA3012 /* Audara/Views/SyncDiagnosticsView.swift in Sources */,
+				RL0010 /* Audara/Views/RemoteLogSettingsSection.swift in Sources */,
+				AA1001 /* Audara/AudaraApp.swift in Sources */,
+				AA2010 /* Audara/Services/PersistenceController.swift in Sources */,
+				AA2011 /* Audara/Services/AudioManager.swift in Sources */,
+				PSPD01B /* Audara/Services/PlaybackSpeedSync.swift in Sources */,
+				PRPL01B /* Audara/Services/PlaybackReplayPolicy.swift in Sources */,
+				AC240001 /* Audara/Models/PlaybackSection.swift in Sources */,
+				AA2012 /* Audara/Services/CloudKitSyncManager.swift in Sources */,
+				AA2013 /* Audara/ViewModels/LibraryViewModel.swift in Sources */,
+				AA2014 /* Audara/ViewModels/PlayerViewModel.swift in Sources */,
+				AA2016 /* Audara/Services/SiriShortcutsManager.swift in Sources */,
+				AA2017 /* Audara/Services/MediaPlayerManager.swift in Sources */,
+				AA2018 /* Audara/Services/WatchConnectivityManager.swift in Sources */,
+				AD1002AD1002AD1002AD1002 /* Audara/Services/Log.swift in Sources */,
+				AA2018A /* Audara/Services/AudioSessionHelper.swift in Sources */,
+				AA2019 /* Audara/Services/PerformanceManager.swift in Sources */,
+				AA2022 /* Audara/Services/WatchSyncCoordinator.swift in Sources */,
+				AA3091 /* Audara/Services/WatchDiagnosticLogPoller.swift in Sources */,
+				RL0002 /* Audara/Services/RemoteLogUploader.swift in Sources */,
+				UT0002 /* Audara/Utilities/UITimings.swift in Sources */,
+				MK0002 /* Audara/Services/RemoteMetricKit.swift in Sources */,
+				RT0002 /* Audara/Services/RemoteTelemetry.swift in Sources */,
+				RL0004 /* Audara/Services/RemoteLogRedactor.swift in Sources */,
+				RL0006 /* Audara/Services/RemoteLogWatchRelay.swift in Sources */,
+				RL0008 /* Audara/Services/RemoteLogs.swift in Sources */,
+				AA2023 /* Audara/Services/WatchSyncCoordinator+EpisodeSync.swift in Sources */,
+				AA2025 /* Audara/Services/WatchSyncCoordinator+WatchCommunication.swift in Sources */,
+				AA2027 /* Audara/Services/WatchSyncCoordinator+Diagnostics.swift in Sources */,
+				A7B0C1D2E3F40123456789AC /* Audara/Services/AudiobookSegmentationRepairService.swift in Sources */,
+				A7B0C1D2E3F4012345678AD2 /* Audara/Services/NeroChapterParser.swift in Sources */,
+				OL1001 /* Audara/Services/OpenLibraryMetadataService.swift in Sources */,
+				D4A4B56F2E61E5540042CCF8 /* Audara/ViewModels/PlayerPresentationViewModel.swift in Sources */,
+				4A3586ADBB5F40E2B2134B87 /* Audara/Views/AudioProgressSlider.swift in Sources */,
+				D4A4B56C2E61E5350042CCF8 /* Audara/Views/FullScreenPlayerView.swift in Sources */,
+				D4A4B56D2E61E5350042CCF8 /* Audara/Views/MiniPlayerView.swift in Sources */,
+				AA30877432D1026706D7E805 /* Audara/Views/EpisodePreviewView.swift in Sources */,
+				AA3002 /* Audara/Models/Audiobook.swift in Sources */,
+				1062384C17D84280927C106D /* Audara/Views/MartianTheme.swift in Sources */,
+				20984BB8AAA6E4BC7131C154 /* Audara/Views/EpisodeListView.swift in Sources */,
+				33C20FC98AFD4BAC4A3EE766 /* Audara/Views/HomeFeedRows.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5D /* Audara/Views/ScrollTitleSupport.swift in Sources */,
+				AA3010 /* Audara/Views/SyncProgressLine.swift in Sources */,
+				0023D458010C4BB3BAAE3BE8 /* Audara/Views/WatchSyncSettingsView.swift in Sources */,
+				8FD1852F50FF4A85A6FAF8D4 /* Audara/Views/AudiobookSegmentSyncView.swift in Sources */,
+				AA3003 /* Audara/Models/WatchSyncState+Extension.swift in Sources */,
+				AA3050 /* Audara/Models/EpisodeWatchSyncState+Extension.swift in Sources */,
+				AAF002 /* Audara/Models/Playlist+WatchSyncProgress.swift in Sources */,
+				AA3060 /* Audara/Views/EpisodeWatchSyncChip.swift in Sources */,
+				AP1001 /* Audara/Models/AppPreferences.swift in Sources */,
+				ACA1001A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift in Sources */,
+				AI1001 /* Audara/Services/AudiobookImportService.swift in Sources */,
+				STSY01B /* Audara/Services/StorytellerSync.swift in Sources */,
+				PPAP01B /* Audara/Services/PinePodsDTOs.swift in Sources */,
+				PPAP02B /* Audara/Services/PinePodsAPIClient.swift in Sources */,
+				PPAC01B /* Audara/Services/PinePodsAccountStore.swift in Sources */,
+				PPMT01B /* Audara/Services/PinePodsMatching.swift in Sources */,
+				PPSY01B /* Audara/Services/PinePodsSync.swift in Sources */,
+				PPAD03B /* Audara/Views/AdSkippedBanner.swift in Sources */,
+				PPAD90B /* Audara/Views/AdSkipBadge.swift in Sources */,
+				PPAD02B /* Audara/Services/PinePodsAdSkipCoordinator.swift in Sources */,
+				PPAD05B /* Audara/Services/PinePodsAdSkipPlaylists.swift in Sources */,
+				PPAD01B /* Audara/Services/AdSkipController.swift in Sources */,
+				PPW301B /* Audara/Services/AdRangeWire.swift in Sources */,
+				PPW302B /* Audara/Services/WatchAdRangesSync.swift in Sources */,
+				PPW303B /* Audara/Services/AdSegmentNormalizer+PinePods.swift in Sources */,
+				PPUI01B /* Audara/ViewModels/PinePodsViewModels.swift in Sources */,
+				PPUI02B /* Audara/Views/PinePodsSettingsView.swift in Sources */,
+				STUI03B /* Audara/Views/StorytellerImportView.swift in Sources */,
+				STUI02B /* Audara/Views/StorytellerSettingsView.swift in Sources */,
+				STUI01B /* Audara/ViewModels/StorytellerViewModels.swift in Sources */,
+				STIM02B /* Audara/Services/StorytellerImportCoordinator.swift in Sources */,
+				STIM01B /* Audara/Services/StorytellerDownloadManager.swift in Sources */,
+				STPM03B /* Audara/Services/StorytellerReadaloudIndexBuilder.swift in Sources */,
+				STPM02B /* Audara/Services/StorytellerZip.swift in Sources */,
+				STPM01B /* Audara/Services/StorytellerPositionMapper.swift in Sources */,
+				STAP03B /* Audara/Services/StorytellerAccountStore.swift in Sources */,
+				STAP02B /* Audara/Services/StorytellerAPIClient.swift in Sources */,
+				STAP01B /* Audara/Services/StorytellerDTOs.swift in Sources */,
+				STLR01B /* Audara/Services/ExternalLinkRepository.swift in Sources */,
+				86AA6022458EAD6ECA5D2084 /* Playable.swift in Sources */,
+				A95913312D56AF9F78BF7E45 /* PodcastService.swift in Sources */,
+				OPML1001 /* Audara/Services/OPMLParser.swift in Sources */,
+				OPML2001 /* Audara/Services/OPMLWriter.swift in Sources */,
+				ICBK1001 /* Audara/Services/ICloudBackupService.swift in Sources */,
+				FEED1001 /* Audara/Services/PodcastFeedFetcher.swift in Sources */,
+				8354086631EDBB57AB7F3DA2 /* PodcastViewModel.swift in Sources */,
+				4DE2EE993FA1258C506DE8D3 /* AddFeedSheet.swift in Sources */,
+				AA01AA01AA01AA01AA01AA01 /* ImportOrderReviewSheet.swift in Sources */,
+				AA2015 /* Audara/Models/DataModel.xcdatamodeld in Sources */,
+				D4FFC3CF2F03F94C00628A99 /* PodcastEmptyStateView.swift in Sources */,
+				5DBDFFE74D812C17DBA72C87 /* Audara/AppDelegate.swift in Sources */,
+				959E899215D209169BE63E8E /* Audara/Services/PodcastDownloadManager.swift in Sources */,
+				B7E1D0A1C2F34A5B8C6D7E01 /* Audara/Services/EpisodeDownloadProgressStore.swift in Sources */,
+				84B649F7F6D0F2BD8CEEE2E7 /* StorageService.swift in Sources */,
+				31B3C0B872C47C7B12E14954 /* Audara/Views/MainTabView.swift in Sources */,
+				89D14C1E1F411E6B47FB3DEC /* Audara/Views/WideLibraryPanes.swift in Sources */,
+				00AA77EF98E58D0BF4D538A2 /* Audara/Views/WideSplitLayout.swift in Sources */,
+				873469846C1745F1BFF2D898 /* Audara/ViewModels/AdaptiveNavigationModel.swift in Sources */,
+				78DC8455E649728A8DE6CBA4 /* Audara/Views/HomeContentView.swift in Sources */,
+				DBC634BDF3DE6D777117966E /* Audara/Views/AudiobooksLibraryView.swift in Sources */,
+				BB1001 /* Audara/Views/DocumentPicker.swift in Sources */,
+				BB1005 /* Audara/Views/LogoView.swift in Sources */,
+				BB1007 /* Audara/Views/AudiobookRow.swift in Sources */,
+				ADB1001A /* Audara/Views/AudiobookDetailView.swift in Sources */,
+				ADB1002A /* Audara/Views/ChapterListView.swift in Sources */,
+				BB1009 /* Audara/Views/ImportProgressOverlay.swift in Sources */,
+				64A7F02D1D73448D65320A31 /* Audara/Views/PodcastSubscriptionsView.swift in Sources */,
+				7C104C2AF155E90833C25D3A /* Audara/Views/SettingsView.swift in Sources */,
+				283ABD2FBF3C58559C21D29E /* Audara/Services/DeferredStartupCoordinator.swift in Sources */,
+				402CF3A41E98592CF6857BEA /* Audara/Utilities/PerformanceLogging.swift in Sources */,
+				AFA9C199E30FDBFAF5E58020 /* Audara/Utilities/FeatureFlags.swift in Sources */,
+				A9F04E3B1C2D4E5F60718295 /* Audara/Utilities/PodcastEpisodeOrdering.swift in Sources */,
+				52A039897DF7A6042120636A /* Audara/Utilities/ArtworkCache.swift in Sources */,
+				C1E96E01E8EE0DD07341CD02 /* Audara/Utilities/ChecksumHelper.swift in Sources */,
+				52370B3322295E937880F872 /* Audara/Utilities/ChecksumCache.swift in Sources */,
+				B0A1C2D3E4F5678901234001 /* Audara/Views/BookmarkListView.swift in Sources */,
+				952CB17E2E1BCFF4D39CBC5B /* Audara/Utilities/HTMLToAttributedString.swift in Sources */,
+				147B9C6D60E21B8AE10A980E /* Audara/Views/PodcastDiscoveryView.swift in Sources */,
+				4EE734035C4A4DE5949BCB4A /* Audara/Views/CategoryPodcastListView.swift in Sources */,
+				4A105F69A0D7405E9F6A5201 /* Audara/Views/PlaylistLibraryView.swift in Sources */,
+				85DC601EB2655122D0A271CA /* Audara/ViewModels/PodcastDiscoveryViewModel.swift in Sources */,
+				66C0907909613E5D42DFE806 /* Audara/Services/PodcastDiscoveryService.swift in Sources */,
+				B6BA2BB420A9F808A618BF67 /* Audara/ViewModels/HomeViewModel.swift in Sources */,
+				49F5A4C0D59A16B772220C5F /* Audara/Views/PodcastPreviewView.swift in Sources */,
+				3946E5A9D461616BC4F9ABA9 /* Audara/Services/NetworkMonitor.swift in Sources */,
+				9FBB5B43913294E72336319D /* Audara/Models/PlaybackCompletionPolicy.swift in Sources */,
+				433FBD79F0BAC76E3F35E19E /* Audara/Models/PreviewPlayableEpisode.swift in Sources */,
+				9E8911FFBD938D98B31E6316 /* Audara/ViewModels/PodcastDetailViewModel.swift in Sources */,
+				72EAA41BFDDB099A04A201FD /* Audara/Views/PodcastDetailView.swift in Sources */,
+				D82B135C8A3F1A155C1A393E /* CachedAsyncImage.swift in Sources */,
+				E91A0A7E0000000000000001 /* EpisodeArtwork.swift in Sources */,
+				4FB323540BE2D79210E4BEEF /* Audara/Views/SyncErrorSheet.swift in Sources */,
+				A679FAD166202984D3711763 /* SyncErrorHandling.swift in Sources */,
+				244DC9F40BCB17A74BA22F18 /* PlaceholderArtworkGenerator.swift in Sources */,
+				87B61066E146FAD11C4FA37E /* ExportTypes.swift in Sources */,
+				4C680BE7A3A8D2AEF02B01DE /* DataExportService.swift in Sources */,
+				C2AABF7DFEF1DFEC39030F01 /* DataImportService.swift in Sources */,
+				E321DDB29713A37C0DC66D26 /* DataManagementView.swift in Sources */,
+				A653BF309322BBB9AA8FB7B2 /* AboutView.swift in Sources */,
+				27D0C18B5BE5761D097BD932 /* EpisodeRowActions.swift in Sources */,
+				7A1B2C3D4E5F60718293A4B5 /* RuleChip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADB7009A1B2C3D4E5F607181 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404E42E5FDA1A00457B86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACA1003A1B2C3D4E5F607180 /* Audara/Models/AppPreferences.swift in Sources */,
+				ACA1002A1B2C3D4E5F607180 /* Audara/Models/AppAccentEnvironment.swift in Sources */,
+				PPW301W /* Audara/Services/AdRangeWire.swift in Sources */,
+				PPW304W /* Audara/Services/AdSkipController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404F02E5FDA1C00457B86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B404FA2E5FDA1C00457B86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ADB7005A1B2C3D4E5F607181 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA0007 /* Audara */;
+			targetProxy = ADB7004A1B2C3D4E5F607181 /* PBXContainerItemProxy */;
+		};
+		D4B404F62E5FDA1C00457B86 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4B404E72E5FDA1A00457B86 /* AudaraWatchApp Watch App */;
+			targetProxy = D4B404F52E5FDA1C00457B86 /* PBXContainerItemProxy */;
+		};
+		D4B405002E5FDA1C00457B86 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4B404E72E5FDA1A00457B86 /* AudaraWatchApp Watch App */;
+			targetProxy = D4B404FF2E5FDA1C00457B86 /* PBXContainerItemProxy */;
+		};
+		D4B405072E5FDA1C00457B86 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4B404E72E5FDA1A00457B86 /* AudaraWatchApp Watch App */;
+			targetProxy = D4B405062E5FDA1C00457B86 /* PBXContainerItemProxy */;
+		};
+		EA6036BD9E27B452741045FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AudaraComplication;
+			target = AA9F52C1AF2B465FC7ED71BB /* AudaraComplication */;
+			targetProxy = 9D9A7C66D482E0CDA9CD2531 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9E030356802CB5F29E329A7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AudaraComplication/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app.watchkitapp.widget;
+				PRODUCT_NAME = AudaraComplication;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		AA0013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = SECRETS001 /* Secrets.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		AA0014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = SECRETS001 /* Secrets.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		AA0015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Audara/Audara.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"Audara/Preview Content\"";
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Audara/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Audara needs access to your photo library to import audio files";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio background-processing";
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Audara/Audara.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"Audara/Preview Content\"";
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Audara/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Audara needs access to your photo library to import audio files";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio background-processing";
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ADB7007A1B2C3D4E5F607181 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app.AudaraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Audara.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Audara";
+				TEST_TARGET_NAME = Audara;
+			};
+			name = Debug;
+		};
+		ADB7008A1B2C3D4E5F607181 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app.AudaraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Audara.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Audara";
+				TEST_TARGET_NAME = Audara;
+			};
+			name = Release;
+		};
+		D4B4050A2E5FDA1C00457B86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AudaraWatchApp-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Audara;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.audara.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D4B4050B2E5FDA1C00457B86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AudaraWatchApp-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Audara;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.audara.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D4B4050C2E5FDA1C00457B86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.audara.app.AudaraWatchApp-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AudaraWatchApp Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudaraWatchApp Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D4B4050D2E5FDA1C00457B86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.audara.app.AudaraWatchApp-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AudaraWatchApp Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudaraWatchApp Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D4B4050E2E5FDA1C00457B86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.audara.app.AudaraWatchApp-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "AudaraWatchApp Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D4B4050F2E5FDA1C00457B86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.audara.app.AudaraWatchApp-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "AudaraWatchApp Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		FEFE189EA636E1F927EB260E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 82W37A9TM4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AudaraComplication/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.audara.app.watchkitapp.widget;
+				PRODUCT_NAME = AudaraComplication;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA0008 /* Build configuration list for PBXNativeTarget "Audara" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0015 /* Debug */,
+				AA0016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0012 /* Build configuration list for PBXProject "Audara" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0013 /* Debug */,
+				AA0014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ADB7006A1B2C3D4E5F607181 /* Build configuration list for PBXNativeTarget "AudaraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADB7007A1B2C3D4E5F607181 /* Debug */,
+				ADB7008A1B2C3D4E5F607181 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4B405102E5FDA1C00457B86 /* Build configuration list for PBXNativeTarget "AudaraWatchApp Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4B4050A2E5FDA1C00457B86 /* Debug */,
+				D4B4050B2E5FDA1C00457B86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4B405112E5FDA1C00457B86 /* Build configuration list for PBXNativeTarget "AudaraWatchApp Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4B4050C2E5FDA1C00457B86 /* Debug */,
+				D4B4050D2E5FDA1C00457B86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4B405122E5FDA1C00457B86 /* Build configuration list for PBXNativeTarget "AudaraWatchApp Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4B4050E2E5FDA1C00457B86 /* Debug */,
+				D4B4050F2E5FDA1C00457B86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F23200B90EFEC10A3334C734 /* Build configuration list for PBXNativeTarget "AudaraComplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E030356802CB5F29E329A7E /* Release */,
+				FEFE189EA636E1F927EB260E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D4FFC3C52F034D3500628A99 /* XCRemoteSwiftPackageReference "FeedKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nmdias/FeedKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.1.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D4FFC3C62F034D3500628A99 /* FeedKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D4FFC3C52F034D3500628A99 /* XCRemoteSwiftPackageReference "FeedKit" */;
+			productName = FeedKit;
+		};
+		D4FFC3C82F034D3500628A99 /* XMLKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D4FFC3C52F034D3500628A99 /* XCRemoteSwiftPackageReference "FeedKit" */;
+			productName = XMLKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA0011 /* Project object */;
+}

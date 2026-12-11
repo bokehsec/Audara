@@ -1,0 +1,73 @@
+{
+ "data": [
+  {
+   "completed": false,
+   "downloaded": true,
+   "episodeartwork": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?ixlib=rails-4.3.1&max-w=3000&ma",
+   "episodedescription": "\n        <p>Scott and Kara break down the canceled Tesla and SpaceX merger, along with Wall Street\u2019s new (and unpopular) 23/5 trading period. The two also discu",
+   "episodeduration": 3774,
+   "episodeid": 16345,
+   "episodepubdate": "2026-12-08T11:00:00",
+   "episodetitle": "Tesla and SpaceX Call It Off, Schumer Eyes Retirement, and Trump\u2019s TikTok Money",
+   "episodeurl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7247674894.mp3",
+   "is_youtube": false,
+   "listendate": "2026-12-08T22:25:51",
+   "listenduration": 1715,
+   "podcastname": "Pivot",
+   "queued": true,
+   "saved": false
+  },
+  {
+   "completed": false,
+   "downloaded": true,
+   "episodeartwork": "https://assets.pippa.io/shows/62e286a934d4d93d6587424a/1796725788456-bc68557c-079e-47cf-bc02-6783022396f5.jpeg",
+   "episodedescription": "<p>The country\u2019s manufacturing industry is on a tear that will not stop. To protect themselves, the world\u2019s democracies <u><a href=\"https://www.economist.com/le",
+   "episodeduration": 1089,
+   "episodeid": 16343,
+   "episodepubdate": "2026-12-08T10:52:45",
+   "episodetitle": "How to tame your dragon: out-making China",
+   "episodeurl": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b17dcb56ff97a60419af8f7/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dX",
+   "is_youtube": false,
+   "listendate": "2026-12-08T16:11:52",
+   "listenduration": 0,
+   "podcastname": "The Intelligence from The Economist",
+   "queued": true,
+   "saved": false
+  },
+  {
+   "completed": false,
+   "downloaded": false,
+   "episodeartwork": "https://image.simplecastcdn.com/images/de87cf60-34a6-41ce-b8f6-f9ea812b3dcc/f39452b3-597c-491b-953d-75eef6a47d34/3000x3000/wntrevorkey2160x21604k_1.jpg?aid=rss_",
+   "episodedescription": "<p>What happens when a guy who built his career explaining the world realizes he only understands part of the story? In Part 1 of this conversation, Trevor and ",
+   "episodeduration": 2341,
+   "episodeid": 13251,
+   "episodepubdate": "2026-12-08T05:00:00",
+   "episodetitle": "Johnny Harris: Are We Heading Toward the Next Global Rupture? (Part 1)",
+   "episodeurl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/db3d2831-8a34-43cf-bb21-e30f543e31c7/episodes/98a09c62-4665-4746-aac2-418fa9a07d27",
+   "is_youtube": false,
+   "listendate": "2026-12-08T16:08:59",
+   "listenduration": 0,
+   "podcastname": "What Now? with Trevor Noah",
+   "queued": true,
+   "saved": false
+  },
+  {
+   "completed": false,
+   "downloaded": false,
+   "episodeartwork": "https://www.cbc.ca/radio/podcasts/images/worldreport-3000x3000.jpg",
+   "episodedescription": "<p>Voters head to the polls today in Ontario, Quebec and Saskatchewan for federal byelections.</p><p> Inuit leaders are sitting down with the Prime Minister and",
+   "episodeduration": 607,
+   "episodeid": 15798,
+   "episodepubdate": "2026-12-07T15:10:00",
+   "episodetitle": "Monday's top stories in 10 minutes",
+   "episodeurl": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_WR_P/media/wr/wr-m54AWrOr-20261207.mp3",
+   "is_youtube": false,
+   "listendate": "2026-12-08T16:08:28",
+   "listenduration": 0,
+   "podcastname": "World Report",
+   "queued": true,
+   "saved": false
+  }
+ ],
+ "total": 38
+}

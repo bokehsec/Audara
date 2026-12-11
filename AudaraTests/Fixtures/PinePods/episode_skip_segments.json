@@ -1,0 +1,28 @@
+{
+ "ad_audio": {
+  "analyzed": {
+   "duration": 1666.429,
+   "fingerprint": "b693fd52ba643fc9bb493a47e192cf8f419e2a250e041775f5ed0b792563bb69",
+   "source": "download"
+  },
+  "download": "match"
+ },
+ "segments": [
+  {
+   "end_time": 123.64,
+   "kind": "ad",
+   "segment_id": 1,
+   "source": "auto-ad",
+   "start_time": 59.96,
+   "status": "active"
+  },
+  {
+   "end_time": 1052.2,
+   "kind": "ad",
+   "segment_id": 2,
+   "source": "auto-ad",
+   "start_time": 841.28,
+   "status": "active"
+  }
+ ]
+}

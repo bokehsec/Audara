@@ -1,0 +1,4 @@
+# Config for the `testflight` tool (see `testflight --help`).
+PROJECT=Audara.xcodeproj
+SCHEME=Audara
+BUNDLE_ID=com.audara.app

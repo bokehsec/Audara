@@ -1,0 +1,163 @@
+{
+  "_source": "GET /api/v2/books/22e4820c-…/listen/manifest.json — description removed. Original download is ONE .m4b (audio/mp4); these hrefs are server-generated chapter tracks.",
+  "metadata": {
+    "title": {
+      "und": "3.5 - The Churn"
+    },
+    "subtitle": {
+      "und": ""
+    },
+    "author": [
+      {
+        "name": {
+          "und": "James S. A. Corey"
+        }
+      }
+    ],
+    "narrator": [
+      {
+        "name": {
+          "und": "Jefferson Mays"
+        }
+      }
+    ],
+    "language": []
+  },
+  "links": [
+    {
+      "href": "manifest.json",
+      "type": "application/audiobook+json",
+      "rel": [
+        "self"
+      ]
+    },
+    {
+      "href": "/api/v2/books/22e4820c-eac7-4742-8ab6-8a21ca9f3dfa/cover?audio=true&h=1024&w=1024&v=1790263564902",
+      "type": "image/jpeg",
+      "rel": [
+        "cover"
+      ]
+    },
+    {
+      "href": "m4b",
+      "type": "audio/mp4",
+      "rel": [
+        "alternate"
+      ]
+    }
+  ],
+  "readingOrder": [
+    {
+      "href": "00000-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "001",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 32.065
+    },
+    {
+      "href": "00001-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "002",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 4147.8730000000005
+    },
+    {
+      "href": "00002-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "003",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 3996.2929999999997
+    },
+    {
+      "href": "00003-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "004",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 111.2494540000007
+    }
+  ],
+  "resources": [
+    {
+      "href": "00000-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "001",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 32.065
+    },
+    {
+      "href": "00001-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "002",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 4147.8730000000005
+    },
+    {
+      "href": "00002-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "003",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 3996.2929999999997
+    },
+    {
+      "href": "00003-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "004",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 111.2494540000007
+    }
+  ],
+  "toc": [
+    {
+      "href": "00000-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "001",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 32.065
+    },
+    {
+      "href": "00001-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "002",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 4147.8730000000005
+    },
+    {
+      "href": "00002-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "003",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 3996.2929999999997
+    },
+    {
+      "href": "00003-00001.mp3",
+      "type": "audio/mpeg",
+      "title": "004",
+      "rel": [
+        "chapter"
+      ],
+      "duration": 111.2494540000007
+    }
+  ]
+}

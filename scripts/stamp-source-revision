@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+revision="$(git -C "$SRCROOT" rev-parse HEAD 2>/dev/null || printf unavailable)"
+if ! git -C "$SRCROOT" diff --quiet --ignore-submodules -- 2>/dev/null || ! git -C "$SRCROOT" diff --cached --quiet --ignore-submodules -- 2>/dev/null || [ -n "$(git -C "$SRCROOT" ls-files --others --exclude-standard 2>/dev/null)" ]; then
+    revision="$revision-dirty"
+fi
+printf '%s\n' "$revision" > "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/SourceRevision.txt"

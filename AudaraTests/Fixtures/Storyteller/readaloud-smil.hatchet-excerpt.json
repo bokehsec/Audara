@@ -1,0 +1,94 @@
+{
+  "_source": "MediaOverlays/index_split_006.smil inside files?format=readaloud, extracted via byte-range ZIP reads; <par> elements shown as text/audio/clipBegin/clipEnd. Hatchet has 20 SMIL files, 2561 clips.",
+  "zipEntries": {
+    "total": 67,
+    "smilFiles": 20,
+    "smilCompressedBytesApprox": 50000,
+    "audioFiles": [
+      {
+        "name": "Audio/00001-00001.mp3",
+        "bytes": 36418752,
+        "originalCounterpart": "Hatchet-Part01.mp3",
+        "maxClipEnd": 4552.046,
+        "originalDuration": 4552.061625
+      },
+      {
+        "name": "Audio/00002-00001.mp3",
+        "bytes": 35523651,
+        "originalCounterpart": "Hatchet-Part02.mp3",
+        "maxClipEnd": 4440.163,
+        "originalDuration": 4440.179256
+      },
+      {
+        "name": "Audio/00003-00001.mp3",
+        "bytes": 34775900,
+        "originalCounterpart": "Hatchet-Part03.mp3",
+        "maxClipEnd": 4346.697,
+        "originalDuration": 4346.713125
+      }
+    ],
+    "opf": "content.opf"
+  },
+  "clips": [
+    {
+      "text": "../index_split_006.html#id121-s30",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2161.410s",
+      "clipEnd": "2162.810s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s31",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2162.810s",
+      "clipEnd": "2171.720s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s32",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2171.720s",
+      "clipEnd": "2172.530s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s33",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2172.530s",
+      "clipEnd": "2173.890s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s34",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2173.890s",
+      "clipEnd": "2179.930s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s35",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2179.930s",
+      "clipEnd": "2181.840s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s36",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2181.840s",
+      "clipEnd": "2183.070s"
+    },
+    {
+      "text": "../index_split_006.html#id121-s37",
+      "audio": "../Audio/00001-00001.mp3",
+      "clipBegin": "2183.070s",
+      "clipEnd": "2184.850s"
+    }
+  ],
+  "expectedResolution": {
+    "locator": {
+      "href": "index_split_006.html",
+      "fragments": [
+        "id121-s34"
+      ]
+    },
+    "audio": "Audio/00001-00001.mp3",
+    "originalTrack": "Hatchet-Part01.mp3",
+    "startSeconds": 2173.89,
+    "globalSeconds": 2173.89
+  }
+}

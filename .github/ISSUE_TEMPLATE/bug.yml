@@ -1,0 +1,37 @@
+name: Bug
+description: Something is broken or behaves wrongly
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: input
+    id: version
+    attributes:
+      label: App version and build
+      description: Shown in Settings.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      multiple: true
+      options:
+        - iPhone
+        - iPad
+        - Apple Watch
+        - Storyteller connection
+        - PinePods link
+        - Podcasts/RSS
+        - Import
+  - type: input
+    id: os
+    attributes:
+      label: iOS / watchOS version

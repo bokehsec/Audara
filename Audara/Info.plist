@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.audara.podcast-prefetch</string>
+		<string>com.audara.feed-refresh</string>
+		<string>com.audara.watch-sync-pump</string>
+		<string>com.audara.icloud-backup</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.audara.app</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>audara</string>
+			</array>
+		</dict>
+	</array>
+	<key>PODCAST_INDEX_API_KEY</key>
+	<string>$(PODCAST_INDEX_API_KEY)</string>
+	<key>PODCAST_INDEX_API_SECRET</key>
+	<string>$(PODCAST_INDEX_API_SECRET)</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Audara connects to your Storyteller server on your local network to import audiobooks and sync your listening progress, and, if you turn on Remote Logging in Diagnostics, sends diagnostic logs to your own server.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<!-- Podcast client: enclosure/download URLs in the wild are frequently
+		     http:// or redirect (often on a background URLSession, where the
+		     redirect can't be rewritten before ATS evaluates it) to an http://
+		     CDN. Allow insecure loads app-wide so any such podcast downloads
+		     rather than failing with NSURLErrorDomain -1022. HTTPS is still used
+		     wherever a host supports it (see the point-of-use upgrade in
+		     PodcastDownloadManager.startDownload). The per-host exceptions below
+		     document known-insecure CDNs. -->
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>ichef.bbci.co.uk</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+			<key>open.live.bbc.co.uk</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+			<key>tritondigital.com</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>iCloud.com.audara.app</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
+			<true/>
+			<key>NSUbiquitousContainerName</key>
+			<string>Audara</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key>
+			<string>Any</string>
+		</dict>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>processing</string>
+		<string>fetch</string>
+	</array>
+</dict>
+</plist>

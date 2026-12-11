@@ -1,0 +1,137 @@
+{
+  "_source": "GET /api/v2/books/0b1c4441-…/listen/manifest.json — description removed",
+  "metadata": {
+    "title": {
+      "und": "Hatchet"
+    },
+    "subtitle": {
+      "und": ""
+    },
+    "author": [],
+    "narrator": [],
+    "language": [
+      "en"
+    ]
+  },
+  "links": [
+    {
+      "href": "manifest.json",
+      "type": "application/audiobook+json",
+      "rel": [
+        "self"
+      ]
+    },
+    {
+      "href": "/api/v2/books/0b1c4441-fe1f-4e98-b815-25fb2b88913f/cover?audio=true&h=1024&w=1024&v=1790211516000",
+      "type": "image/jpeg",
+      "rel": [
+        "cover"
+      ]
+    }
+  ],
+  "readingOrder": [
+    {
+      "href": "Hatchet-Part01.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 1",
+      "rel": [
+        "chapter"
+      ],
+      "size": 36460525,
+      "duration": 4552.061625,
+      "bitrate": 64077
+    },
+    {
+      "href": "Hatchet-Part02.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 2",
+      "rel": [
+        "chapter"
+      ],
+      "size": 35564442,
+      "duration": 4440.179256,
+      "bitrate": 64077
+    },
+    {
+      "href": "Hatchet-Part03.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 3",
+      "rel": [
+        "chapter"
+      ],
+      "size": 34816713,
+      "duration": 4346.713125,
+      "bitrate": 64079
+    }
+  ],
+  "resources": [
+    {
+      "href": "Hatchet-Part01.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 1",
+      "rel": [
+        "chapter"
+      ],
+      "size": 36460525,
+      "duration": 4552.061625,
+      "bitrate": 64077
+    },
+    {
+      "href": "Hatchet-Part02.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 2",
+      "rel": [
+        "chapter"
+      ],
+      "size": 35564442,
+      "duration": 4440.179256,
+      "bitrate": 64077
+    },
+    {
+      "href": "Hatchet-Part03.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 3",
+      "rel": [
+        "chapter"
+      ],
+      "size": 34816713,
+      "duration": 4346.713125,
+      "bitrate": 64079
+    }
+  ],
+  "toc": [
+    {
+      "href": "Hatchet-Part01.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 1",
+      "rel": [
+        "chapter"
+      ],
+      "size": 36460525,
+      "duration": 4552.061625,
+      "bitrate": 64077
+    },
+    {
+      "href": "Hatchet-Part02.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 2",
+      "rel": [
+        "chapter"
+      ],
+      "size": 35564442,
+      "duration": 4440.179256,
+      "bitrate": 64077
+    },
+    {
+      "href": "Hatchet-Part03.mp3",
+      "type": "audio/mpeg",
+      "title": "Track 3",
+      "rel": [
+        "chapter"
+      ],
+      "size": 34816713,
+      "duration": 4346.713125,
+      "bitrate": 64079
+    }
+  ]
+}

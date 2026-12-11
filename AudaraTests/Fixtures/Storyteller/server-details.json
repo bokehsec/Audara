@@ -1,0 +1,15 @@
+{
+  "_source": "GET /api/v2/server/details (2026-09-24, beta.40)",
+  "id": "0ec199ab-48af-473c-8875-942ec24ef36d",
+  "name": "Storyteller",
+  "publicUrl": null,
+  "capabilities": [
+    "book-upload",
+    "media-manage",
+    "metadata-edit",
+    "opds",
+    "progress-sync",
+    "readaloud-process"
+  ],
+  "version": "3.0.0-beta.40"
+}

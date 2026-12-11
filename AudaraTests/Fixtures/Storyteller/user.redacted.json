@@ -1,0 +1,26 @@
+{
+  "_source": "GET /api/v2/user — identity redacted",
+  "id": "bd029238-7b2c-400b-af9f-7e3b9b567c8d",
+  "name": "test-user",
+  "username": "test-user",
+  "email": "redacted@example.com",
+  "permissions": {
+    "bookCreate": true,
+    "bookDelete": true,
+    "bookDownload": true,
+    "bookList": true,
+    "bookProcess": true,
+    "bookRead": true,
+    "bookUpdate": true,
+    "collectionCreate": true,
+    "inviteDelete": true,
+    "inviteList": true,
+    "settingsUpdate": true,
+    "userCreate": true,
+    "userDelete": true,
+    "userList": true,
+    "userRead": true,
+    "userUpdate": true,
+    "userPasswordReset": true
+  }
+}

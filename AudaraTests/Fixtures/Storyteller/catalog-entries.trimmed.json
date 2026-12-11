@@ -1,0 +1,182 @@
+{
+  "_source": "GET /api/v2/books — selected entries, fields trimmed to those Audara needs",
+  "entries": [
+    {
+      "_case": "readaloud, multi-file, text locator with sentence fragment",
+      "uuid": "0b1c4441-fe1f-4e98-b815-25fb2b88913f",
+      "id": 8775292890214685,
+      "title": "Hatchet",
+      "status": {
+        "uuid": "ff431334-823e-42d0-85e2-05193f58f91f",
+        "name": "Downloads",
+        "label": "Downloads",
+        "createdAt": "2026-08-26 12:16:01",
+        "updatedAt": "2026-08-26 12:20:02"
+      },
+      "position": {
+        "uuid": "1b20e1af-ae49-45b2-a690-e1f6161278c3",
+        "locator": {
+          "href": "index_split_006.html",
+          "type": "application/xhtml+xml",
+          "locations": {
+            "progression": 0.20182154831606866,
+            "fragments": [
+              "id121-s34"
+            ],
+            "totalProgression": 0.16720538717857128
+          }
+        },
+        "timestamp": 1787156691182,
+        "createdAt": "2026-08-18 22:10:00",
+        "updatedAt": "2026-08-23 20:20:56"
+      },
+      "alignmentSummary": {
+        "grade": "S",
+        "score": 98.17,
+        "confidence": 0,
+        "sentenceCoverage": 97.6,
+        "audioCoverage": 99.5,
+        "failedChapters": 0,
+        "unalignedAudio": 3,
+        "previousGrade": null
+      },
+      "audiobook": {
+        "uuid": "9b3e1ca5-994e-4f49-a061-4af1b31003c7",
+        "missing": false,
+        "fingerprint": "d:3:106841680:4060638359018973871",
+        "duration": 13338.954006000002,
+        "fileSize": 106841680
+      },
+      "readaloud": {
+        "uuid": "7435d7f4-cf76-462b-aadb-af76570703f1",
+        "missing": false,
+        "status": "ALIGNED",
+        "fingerprint": "f:107693123:1787090573",
+        "duration": 13338.954006000002,
+        "fileSize": 107693123
+      },
+      "ebook": {
+        "uuid": "53c23ee7-7487-4eda-acf5-949f010456c7",
+        "missing": true
+      }
+    },
+    {
+      "_case": "single file, no chapters, unsafe filename characters",
+      "uuid": "44d88076-f26a-434b-999b-360690ed529d",
+      "id": 1573466922356240,
+      "title": "True Facts That Sound Like Bull$#*t: Nature",
+      "status": {
+        "uuid": "ff431334-823e-42d0-85e2-05193f58f91f",
+        "name": "Downloads",
+        "label": "Downloads",
+        "createdAt": "2026-08-26 12:16:01",
+        "updatedAt": "2026-08-26 12:20:02"
+      },
+      "position": null,
+      "alignmentSummary": null,
+      "audiobook": {
+        "uuid": "fb0ecd61-cc79-4e13-9043-639e6de67d41",
+        "missing": false,
+        "fingerprint": "d:1:64360198:14059303844182614394",
+        "duration": 8032.86,
+        "fileSize": 64360198
+      },
+      "readaloud": null,
+      "ebook": null
+    },
+    {
+      "_case": "single M4B with 4 chapters (listen manifest shows generated mp3 chapter tracks)",
+      "uuid": "22e4820c-eac7-4742-8ab6-8a21ca9f3dfa",
+      "id": 60116698242473,
+      "title": "3.5 - The Churn",
+      "status": {
+        "uuid": "ff431334-823e-42d0-85e2-05193f58f91f",
+        "name": "Downloads",
+        "label": "Downloads",
+        "createdAt": "2026-08-26 12:16:01",
+        "updatedAt": "2026-08-26 12:20:02"
+      },
+      "position": null,
+      "alignmentSummary": null,
+      "audiobook": {
+        "uuid": "dcf4333f-713d-4923-80ce-da902c4e19e1",
+        "missing": false,
+        "fingerprint": "d:1:34972949:5224248769565582166",
+        "duration": 8287.480454,
+        "fileSize": 34972949
+      },
+      "readaloud": null,
+      "ebook": null
+    },
+    {
+      "_case": "broken: audiobook without duration/fingerprint, readaloud ERROR — must be ineligible",
+      "uuid": "4e2a40bd-e3fb-4874-bd25-02ef0840d0fc",
+      "id": 5050332935254563,
+      "title": "Achebe, Chinua - Things Fall Apart",
+      "status": {
+        "uuid": "378f4158-9932-4cbb-97ef-9253a7452a5f",
+        "name": "To read",
+        "label": "To read",
+        "createdAt": "2026-08-18 19:30:55",
+        "updatedAt": "2026-08-25 10:52:06"
+      },
+      "position": null,
+      "alignmentSummary": null,
+      "audiobook": {
+        "uuid": "506bbcec-0d61-4aa5-aa54-2f63be959cb8",
+        "missing": false,
+        "fingerprint": null,
+        "duration": null,
+        "fileSize": null
+      },
+      "readaloud": {
+        "uuid": "a874f046-14df-4990-86ff-3c022b87ad7f",
+        "missing": false,
+        "status": "ERROR",
+        "fingerprint": null,
+        "duration": null,
+        "fileSize": null
+      },
+      "ebook": {
+        "uuid": "8bf07e60-2e69-4178-a4e3-6af6d67f9dd6",
+        "missing": true
+      }
+    },
+    {
+      "_case": "ebook-only book with a reading-only text locator (no sentence fragment)",
+      "uuid": "05f9b9e6-df48-4b54-9090-ae2945ea27ec",
+      "id": 7414894294624190,
+      "title": "Regime Change",
+      "status": {
+        "uuid": "ff431334-823e-42d0-85e2-05193f58f91f",
+        "name": "Downloads",
+        "label": "Downloads",
+        "createdAt": "2026-08-26 12:16:01",
+        "updatedAt": "2026-08-26 12:20:02"
+      },
+      "position": {
+        "uuid": "fcc18edf-564e-4556-ab92-a4eb50f242e6",
+        "locator": {
+          "href": "e9781668067260/xhtml/authornote.xhtml",
+          "type": "application/xhtml+xml",
+          "locations": {
+            "fragments": [],
+            "progression": 0,
+            "totalProgression": 0.007984031936127744,
+            "position": 5
+          }
+        },
+        "timestamp": 1789425784859,
+        "createdAt": "2026-09-14 22:43:05",
+        "updatedAt": "2026-09-14 22:43:05"
+      },
+      "alignmentSummary": null,
+      "audiobook": null,
+      "readaloud": null,
+      "ebook": {
+        "uuid": "0d1f9fae-8090-471b-b4b8-c672a6c72a98",
+        "missing": true
+      }
+    }
+  ]
+}

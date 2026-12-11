@@ -1,0 +1,56 @@
+{
+ "episodes": [
+  {
+   "podcastname": "Today, Explained",
+   "Episodetitle": "AOC chooses the Senate",
+   "Episodepubdate": "2026-12-09T19:25:00",
+   "Episodedescription": "\n        <p>Representative Alexandria Ocasio-Cortez isn\u2019t running for president, but her decision will have major implications on how the 2028 race plays out.</",
+   "Episodeartwork": "https://megaphone-images.spotifycdn.com/podcasts/7eb855d6-d05c-11f0-a63b-f36a091643dc/image/5a6e35d58d864eeb915615de9b180754.png?max-w=3000&max-h=3000&fit=crop&",
+   "Episodeurl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1889148546.mp3",
+   "Episodeduration": 1540,
+   "Listenduration": null,
+   "Episodeid": 16355,
+   "Completed": false,
+   "saved": false,
+   "queued": false,
+   "downloaded": true,
+   "is_youtube": false,
+   "is_video": false
+  },
+  {
+   "podcastname": "Today, Explained",
+   "Episodetitle": "Netanya-who?",
+   "Episodepubdate": "2026-12-08T19:15:00",
+   "Episodedescription": "\n        <p>Israel seems on the cusp of getting a new prime minister. What would Gadi Eisenkot mean for Gaza, Iran, and Israel\u2019s reputation around the world?</p",
+   "Episodeartwork": "https://megaphone-images.spotifycdn.com/podcasts/7ea7f1a0-d05c-11f0-a63b-ab5958b6491d/image/5d803499e342f906e89a6a83e58126e0.png?max-w=3000&max-h=3000&fit=crop&",
+   "Episodeurl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1158666228.mp3",
+   "Episodeduration": 1539,
+   "Listenduration": null,
+   "Episodeid": 16346,
+   "Completed": false,
+   "saved": false,
+   "queued": false,
+   "downloaded": true,
+   "is_youtube": false,
+   "is_video": false
+  },
+  {
+   "podcastname": "Today, Explained",
+   "Episodetitle": "The new money ruining sports",
+   "Episodepubdate": "2026-12-07T19:15:00",
+   "Episodedescription": "\n        <p>The MLB lockout is the latest example of how sports franchise owners are looking to juice their bottom line, while wrecking the experience for fans.",
+   "Episodeartwork": "https://megaphone-images.spotifycdn.com/podcasts/7e97138a-d05c-11f0-a63b-17d3816a9b93/image/a7a29df0c6fc4eaef4f5116f3c80186d.png?max-w=3000&max-h=3000&fit=crop&",
+   "Episodeurl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7967666680.mp3",
+   "Episodeduration": 1539,
+   "Listenduration": 0,
+   "Episodeid": 13454,
+   "Completed": false,
+   "saved": true,
+   "queued": true,
+   "downloaded": true,
+   "is_youtube": false,
+   "is_video": false
+  }
+ ],
+ "total": 2345
+}

@@ -1,0 +1,44 @@
+{
+  "_source": "GET /api/v2/books/{id}/files with Range: bytes=0-0 (and 0-15), 2026-09-24",
+  "singleFile": {
+    "book": "44d88076-…",
+    "status": 206,
+    "contentType": "audio/mpeg",
+    "contentRange": "bytes 0-0/64360198",
+    "contentDisposition": "attachment; filename=\"True Facts That Sound Like Bull$#*t: Nature.mp3\"",
+    "etagRequest1": "\"9e9a99dab176ce55e774e77052ce6776\"",
+    "etagRequest2": "\"9e9a99dab176ce55e774e77052ce6776\"",
+    "xStorytellerHashPrefix": "23cbb7dab04c0058"
+  },
+  "singleM4B": {
+    "book": "22e4820c-…",
+    "status": 206,
+    "contentType": "audio/mp4",
+    "contentRange": "bytes 0-15/34972949",
+    "contentDisposition": "attachment; filename=\"3.5 - The Churn.m4b\"",
+    "magic": "00 00 00 1c 66 74 79 70 69 73 6f 6d 00 00 02 00"
+  },
+  "multiFileZip": {
+    "book": "fbd23ed5-…",
+    "status": 206,
+    "contentType": "application/zip",
+    "contentRange": "bytes 0-0/104648743",
+    "contentDisposition": "attachment; filename=\"Mark Twain Audio Collection (Disc 1).zip\"",
+    "etagRequest1": "\"dbb282598182b306f3cf4d1aaebe7ffd\"",
+    "etagRequest2": "\"ca7facf3bad8f94dee94661b1009917d\"",
+    "xStorytellerHashPrefixBoth": "e36760b8b68f37ae"
+  },
+  "multiFileRpf": {
+    "book": "fbd23ed5-…",
+    "status": 206,
+    "contentType": "application/audiobook+zip",
+    "contentRange": "bytes 0-0/104650137",
+    "contentDisposition": "attachment; filename=\"Mark Twain Audio Collection (Disc 1).audiobook\""
+  },
+  "suffixRangeBug": {
+    "request": "Range: bytes=-262144 on a 107693123-byte readaloud EPUB",
+    "status": 206,
+    "contentRange": "bytes 0-262144/107693123",
+    "note": "server returns the FIRST bytes; suffix ranges unsupported"
+  }
+}
