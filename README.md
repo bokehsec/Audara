@@ -23,11 +23,9 @@ PinePods is optional. Audara works fully on its own, with no server and no accou
 ## Screenshots
 
 <p>
-  <img src="docs/screenshots/home.png" alt="Home screen with Continue Listening and On Deck" width="170">
-  <img src="docs/screenshots/podcast.png" alt="Podcast show page with its episode list" width="170">
-  <img src="docs/screenshots/podcast-player.png" alt="Podcast episode player" width="170">
-  <img src="docs/screenshots/audiobooks.png" alt="Audiobook library with progress filters" width="170">
-  <img src="docs/screenshots/player.png" alt="Audiobook player with chapter progress, speed, sleep timer, chapters and bookmarks" width="170">
+  <img src="docs/screenshots/home.png" alt="Home screen with Continue Listening and On Deck" width="230">
+  <img src="docs/screenshots/player.png" alt="Full-screen player" width="230">
+  <img src="docs/screenshots/audiobooks.png" alt="Audiobook library with progress filters" width="230">
 </p>
 
 Podcast names and artwork belong to their publishers and are shown only to illustrate the app. The audiobooks are sample files with placeholder covers.
