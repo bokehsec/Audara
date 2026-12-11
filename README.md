@@ -4,6 +4,17 @@ Audara is an audiobook and podcast player for iPhone, iPad and Apple Watch. It p
 
 The source is available under the PolyForm Noncommercial licence (see [Licence](#licence)). It is source-available, not open source in the OSI sense.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/home.png" alt="Home screen with Continue Listening and On Deck" width="200">
+  <img src="docs/screenshots/player.png" alt="Audiobook player with chapter progress, speed, sleep timer, chapters and bookmarks" width="200">
+  <img src="docs/screenshots/audiobooks.png" alt="Audiobook library with progress filters" width="200">
+  <img src="docs/screenshots/podcast.png" alt="Podcast show page with its episode list" width="200">
+</p>
+
+The books and shows pictured are sample content made for these screenshots.
+
 ## Features
 
 - **Audiobooks:** import audio files from the Files app, chapters, bookmarks, resume where you left off, background playback with Lock Screen and Control Center controls.
