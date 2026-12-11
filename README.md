@@ -1,14 +1,14 @@
 # Audara
 
-Audara is an audiobook and podcast player for iPhone, iPad and Apple Watch. It plays your own audio files and podcasts from RSS feeds, skips podcast ads with a PinePods server, and puts your books and episodes on the Apple Watch for listening without the phone.
+Audara is an audiobook and podcast player for iPhone, iPad and Apple Watch. It plays your own audio files and podcasts from RSS feeds, can skip podcast ads when linked to an optional PinePods server, and puts your books and episodes on the Apple Watch for listening without the phone.
 
 The source is available under the PolyForm Noncommercial licence (see [Licence](#licence)). It is source-available, not open source in the OSI sense.
 
 ## Highlights
 
-### PinePods server and ad skipping
+### PinePods server and ad skipping (optional)
 
-Link Audara to your own [PinePods](https://github.com/madeofpendletonwool/PinePods) server:
+PinePods is optional. Audara works fully on its own, with no server and no account; everything else in this README needs nothing but the app. If you run your own [PinePods](https://github.com/madeofpendletonwool/PinePods) server, linking it adds:
 
 - **Ad skipping.** PinePods finds the ads in an episode, and Audara jumps over them during playback, on iPhone and on Apple Watch. You choose the shows and playlists it applies to. This needs the AI add-on on your PinePods server.
 - **Progress sync, both ways.** Where you are in an episode, and whether you have finished it, stays in step between Audara and PinePods.
