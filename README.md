@@ -1,8 +1,24 @@
 # Audara
 
-Audara is an audiobook and podcast player for iPhone, iPad and Apple Watch. It plays your own audio files and podcasts from RSS feeds, keeps downloads for offline listening, and plays on the Apple Watch without the phone nearby.
+Audara is an audiobook and podcast player for iPhone, iPad and Apple Watch. It plays your own audio files and podcasts from RSS feeds, skips podcast ads with a PinePods server, and puts your books and episodes on the Apple Watch for listening without the phone.
 
 The source is available under the PolyForm Noncommercial licence (see [Licence](#licence)). It is source-available, not open source in the OSI sense.
+
+## Highlights
+
+### PinePods server and ad skipping
+
+Link Audara to your own [PinePods](https://github.com/madeofpendletonwool/PinePods) server:
+
+- **Ad skipping.** PinePods finds the ads in an episode, and Audara jumps over them during playback, on iPhone and on Apple Watch. You choose the shows and playlists it applies to. This needs the AI add-on on your PinePods server.
+- **Progress sync, both ways.** Where you are in an episode, and whether you have finished it, stays in step between Audara and PinePods.
+- **Your library stays yours.** Audara keeps its own podcasts, downloads and playlists. Shows are matched to PinePods by feed address, and unlinking changes nothing else.
+
+### Apple Watch, without the phone
+
+- **Audiobooks and podcasts on the Watch.** Books and episodes are copied from the iPhone and play on the Watch with the phone left at home.
+- **Automatic for podcasts.** Episodes in On Deck and Continue Listening can sync to the Watch on their own.
+- **One position everywhere.** Listening position and per-book or per-show speed carry over between iPhone and Watch, and skipped ads are skipped on the Watch too.
 
 ## Screenshots
 
@@ -22,10 +38,9 @@ Podcast names and artwork belong to their publishers and are shown only to illus
 - **Podcasts:** subscribe by RSS URL or search (Podcast Index, with an iTunes fallback), browse charts and categories, stream or download episodes, import subscriptions from OPML, background refresh.
 - **Playlists:** playlists, including system smart playlists such as On Deck.
 - **Playback controls:** per-book and per-show playback speed (0.5x to 2x), sleep timer, skip intervals and resume rewind in Settings.
-- **Apple Watch:** audiobooks and podcast episodes sync from the phone over WatchConnectivity and play standalone on the watch; Digital Crown volume; a watch complication; playback speed and position sync between phone and watch.
+- **Apple Watch extras:** Digital Crown volume and a watch complication (see [Highlights](#highlights) for sync and offline playback).
 - **iPad:** a wide, split-view layout.
 - **Storyteller (optional):** connect to your own Storyteller server, import books as local audiobooks, and sync progress back.
-- **PinePods (optional):** link your own PinePods server to sync play position and played state, and skip ads in shows you choose (needs the AI add-on on your PinePods server).
 - **Backup and export:** export and import library data, and metadata-only backups to your iCloud Drive (audio files are not backed up).
 - **Diagnostics (optional, off by default):** see [Privacy](#privacy).
 
